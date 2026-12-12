@@ -28,6 +28,8 @@ Le fichier judge-<plage>.json donne, pour chaque carte :
 
 4. Ouvre ta candidate en grand et donne la **boîte du sujet** en fractions de l'image (x, y du coin haut gauche, puis w et h, tout entre 0 et 1). Garde les marges et les légendes hors de la boîte. Attention : le script élargit la boîte de 15 % et garde au moins 800 px de large, donc un texte proche du bord peut revenir dans le cadre. Contrôle-le au dry-run.
 
+   **Objet entier (règle Valentin 2026-11-29)** : une pièce de monnaie, une médaille, un billet, un sceau, une statuette, un vase, un bijou, un os gravé, une tablette, un instrument — tout objet qu'on doit voir **en entier** — ne doit jamais être coupé par le cadre. Donne alors une boîte qui englobe **tout** l'objet (bords compris) et ajoute `"whole": true` à la ligne : le script cadre au ratio paysage autour de l'objet entier et, si l'image source est trop étroite (pièce sur fond carré), comble les bords avec la couleur de fond. Pour les cartes de type `money`, c'est automatique, mais mets quand même `"whole": true`. Si l'image montre deux faces côte à côte, choisis-en une seule (boîte sur une face) plutôt que de couper les deux.
+
 5. Confiance :
    - `high` : pertinent, sans indice, de bonne qualité ;
    - `low` : un doute sur l'un de ces points ;
@@ -39,6 +41,7 @@ Le fichier judge-<plage>.json donne, pour chaque carte :
 
 ```
 {"dexNum":"1147","pick":3,"box":{"x":0.1,"y":0.05,"w":0.7,"h":0.85},"confidence":"high","issues":[],"reasoning":"une phrase en français"}
+{"dexNum":"1868","pick":4,"box":{"x":0.04,"y":0.03,"w":0.92,"h":0.94},"whole":true,"confidence":"high","issues":[],"reasoning":"pièce entière, bords compris"}
 ```
 
 Puis vérifie depuis `c:\projets\Historydex\scrap_historical_data` avec `npx tsx scripts/apply-image-picks.ts data/_images-candidates/picks-<plage>.jsonl`. C'est un dry-run : n'utilise jamais `--apply`.

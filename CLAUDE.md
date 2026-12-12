@@ -176,6 +176,7 @@ Détails dans [.claude/rules/editorial-rules.md](.claude/rules/editorial-rules.m
 - `wherePrompt` = `pre + verb + post` ; le verbe est mis en évidence par l'app.
 - Espacement strict : `pre` finit par une espace, `verb` sans espace en bord, `post` commence par une espace (sinon mots collés — invariant bloquant `*-verb-post-glue`).
 - Cohérence `placeKind` ↔ verbe (« exposée » pour `current_exhibition`, « signé » pour `signature_place`, etc.) — outillée en warning (`placeKind-verb-coherence`), arbitrée par `card-qa`.
+- **Pays = pas d'anachronisme ni de camp** (décision Valentin 2026-11-24, après une demande de joueuse « Israël → Palestine ») : un événement ancien/médiéval ou un lieu au statut disputé (Jérusalem, Cisjordanie, Gaza, Golan, Crimée, Kosovo, Cachemire, Taïwan, Sahara occidental…) prend `canonical.place.countryCode: null` → le pays affiché devient le `placeLabel` de chaque locale (« Terre sainte », « Yalta (Crimée) », « Empire d'Alexandre »). L'État réel seulement pour l'époque contemporaine (1948 → Israël, Qumrân 1947 → Palestine). Corriger une carte déjà en base : `countryCode: null` + `contentVersion` +1, puis `npm run push:db -- --max-dex <n>` (**jamais un `push:db` complet** pour une correction : il publierait toutes les cartes approuvées en attente).
 
 ## Comment utiliser agents et skills
 

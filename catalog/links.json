@@ -6,6 +6,7 @@
       "name": "Napoléon",
       "titleName": "Grognard de l'Empire",
       "dexNums": [
+        "1990",
         "1683",
         "1227",
         "1539",
@@ -22,6 +23,7 @@
         "1199",
         "961",
         "1543",
+        "2074",
         "045",
         "982",
         "1647"
@@ -37,14 +39,22 @@
         "106",
         "675",
         "784",
+        "1794",
         "338",
         "463",
         "289",
         "339",
         "198",
+        "1839",
         "513",
+        "1824",
+        "2008",
+        "2021",
+        "2109",
+        "2006",
         "678",
         "759",
+        "2007",
         "180",
         "677",
         "1583",
@@ -77,6 +87,7 @@
       "name": "Les éruptions",
       "titleName": "Chasseur de volcans",
       "dexNums": [
+        "1836",
         "007",
         "197",
         "019",
@@ -102,6 +113,8 @@
         "248",
         "442",
         "082",
+        "2087",
+        "1974",
         "320",
         "051",
         "147",
@@ -137,6 +150,7 @@
         "756",
         "004",
         "485",
+        "1840",
         "055"
       ]
     },
@@ -152,10 +166,12 @@
         "670",
         "530",
         "773",
+        "1831",
         "698",
         "461",
         "673",
-        "1518"
+        "1518",
+        "1782"
       ]
     },
     {
@@ -172,6 +188,7 @@
         "152",
         "1159",
         "1158",
+        "1988",
         "099",
         "1163",
         "1550"
@@ -189,6 +206,7 @@
         "264",
         "709",
         "776",
+        "2016",
         "731",
         "275",
         "027",
@@ -199,7 +217,9 @@
         "033",
         "345",
         "825",
+        "1991",
         "173",
+        "1891",
         "826",
         "753",
         "802",
@@ -270,6 +290,7 @@
       "icon": "candle",
       "name": "Les génocides",
       "dexNums": [
+        "1978",
         "087",
         "091",
         "1373",
@@ -308,8 +329,12 @@
         "1611",
         "1603",
         "221",
+        "1763",
         "1622",
         "799",
+        "1895",
+        "2053",
+        "2058",
         "279",
         "128",
         "398",
@@ -391,6 +416,7 @@
         "288",
         "1117",
         "1131",
+        "1813",
         "1130",
         "1116"
       ]
@@ -417,11 +443,15 @@
       "dexNums": [
         "042",
         "213",
+        "1980",
         "1540",
         "049",
+        "1787",
         "270",
         "1450",
         "095",
+        "1925",
+        "1969",
         "1542"
       ]
     },
@@ -435,9 +465,12 @@
         "572",
         "416",
         "029",
+        "1888",
+        "1952",
         "1167",
         "252",
         "1479",
+        "1914",
         "1448",
         "1166"
       ]
@@ -479,9 +512,13 @@
       "name": "La Seconde Guerre mondiale",
       "titleName": "Résistant",
       "dexNums": [
+        "1935",
         "1203",
+        "2065",
         "971",
         "968",
+        "1932",
+        "1968",
         "465",
         "1663",
         "1423",
@@ -491,19 +528,26 @@
         "1373",
         "1662",
         "1665",
+        "1902",
         "143",
         "1478",
         "1205",
         "1482",
         "1577",
+        "1967",
         "423",
         "1664",
+        "1771",
+        "1772",
+        "1927",
+        "2066",
         "367",
         "1204",
         "050",
         "446",
         "1552",
-        "1716"
+        "1716",
+        "1918"
       ]
     },
     {
@@ -521,6 +565,7 @@
         "266",
         "1190",
         "1512",
+        "1882",
         "527",
         "079",
         "582",
@@ -536,6 +581,7 @@
         "1382",
         "641",
         "119",
+        "2077",
         "1183",
         "1607",
         "1359",
@@ -552,10 +598,12 @@
       "titleName": "Mandarin",
       "dexNums": [
         "062",
+        "1859",
         "112",
         "1172",
         "159",
         "1468",
+        "1878",
         "1192",
         "1193"
       ]
@@ -574,7 +622,10 @@
         "1269",
         "094",
         "1278",
-        "1275"
+        "1275",
+        "2071",
+        "1917",
+        "1827"
       ]
     },
     {
@@ -633,7 +684,9 @@
         "098",
         "1142",
         "1141",
-        "1140"
+        "1140",
+        "1912",
+        "1911"
       ]
     },
     {
@@ -641,13 +694,24 @@
       "icon": "swords",
       "name": "La guerre froide",
       "dexNums": [
+        "1965",
         "449",
+        "1789",
+        "2033",
         "1548",
         "972",
         "719",
+        "1787",
+        "1915",
+        "1733",
+        "1805",
+        "2034",
+        "2076",
         "448",
         "1670",
-        "053"
+        "053",
+        "1925",
+        "1969"
       ]
     },
     {
@@ -659,6 +723,7 @@
         "574",
         "120",
         "1377",
+        "1959",
         "523"
       ]
     },
@@ -668,13 +733,17 @@
       "name": "Les croisades",
       "dexNums": [
         "024",
+        "1863",
         "998",
         "473",
+        "2081",
         "1502",
         "483",
         "1303",
+        "1876",
         "1604",
-        "1470"
+        "1470",
+        "1874"
       ]
     },
     {
@@ -685,9 +754,12 @@
         "1579",
         "1361",
         "018",
+        "1790",
         "1496",
         "849",
+        "1791",
         "024",
+        "1863",
         "473"
       ]
     },
@@ -701,7 +773,8 @@
         "487",
         "1709",
         "1174",
-        "1493"
+        "1493",
+        "1999"
       ]
     },
     {
@@ -711,10 +784,12 @@
       "dexNums": [
         "232",
         "366",
+        "1872",
         "1726",
         "430",
         "1528",
         "1521",
+        "1890",
         "035"
       ]
     },
@@ -725,6 +800,7 @@
       "dexNums": [
         "594",
         "1511",
+        "2108",
         "856",
         "1618",
         "1614",
@@ -738,6 +814,7 @@
       "name": "Les califats",
       "dexNums": [
         "1516",
+        "1873",
         "1710",
         "1469",
         "1503",
@@ -751,12 +828,19 @@
       "dexNums": [
         "365",
         "164",
+        "2054",
         "1519",
         "1650",
         "1433",
         "1547",
         "1657",
-        "1461"
+        "1919",
+        "1920",
+        "1975",
+        "1461",
+        "2113",
+        "1921",
+        "2097"
       ]
     },
     {
@@ -766,7 +850,9 @@
       "dexNums": [
         "1490",
         "009",
+        "1862",
         "196",
+        "2130",
         "222",
         "1565",
         "502"
@@ -783,6 +869,7 @@
         "744",
         "1416",
         "738",
+        "1989",
         "351",
         "494",
         "737",
@@ -790,7 +877,12 @@
         "1481",
         "1529",
         "693",
+        "1909",
+        "1820",
+        "1906",
         "1379",
+        "1908",
+        "1910",
         "1564",
         "1675"
       ]
@@ -804,6 +896,7 @@
         "1563",
         "351",
         "1481",
+        "1907",
         "1673"
       ]
     },
@@ -831,11 +924,13 @@
       "name": "Légendes de la musique populaire",
       "dexNums": [
         "1658",
+        "2043",
         "1480",
         "1080",
         "1421",
         "1544",
-        "1106"
+        "1106",
+        "1739"
       ]
     },
     {
@@ -854,8 +949,14 @@
       "icon": "paint",
       "name": "Les post-impressionnistes",
       "dexNums": [
+        "2035",
+        "1937",
         "886",
+        "1757",
+        "2036",
         "885",
+        "2037",
+        "2102",
         "909",
         "1580"
       ]
@@ -871,7 +972,9 @@
         "1567",
         "1245",
         "1729",
-        "1676"
+        "2046",
+        "1676",
+        "1803"
       ]
     },
     {
@@ -891,10 +994,17 @@
       "icon": "star",
       "name": "Jeux et casse-têtes",
       "dexNums": [
+        "2032",
         "1392",
         "331",
+        "1866",
+        "2025",
+        "2023",
+        "1800",
         "1252",
+        "1816",
         "1698",
+        "1817",
         "1555",
         "303",
         "1718"
@@ -906,10 +1016,15 @@
       "name": "Les grands ponts",
       "dexNums": [
         "846",
+        "1750",
         "1602",
         "1700",
         "1628",
+        "1948",
+        "2119",
+        "1808",
         "987",
+        "1986",
         "986",
         "1577"
       ]
@@ -920,6 +1035,7 @@
       "name": "Les grands ouvrages hydrauliques",
       "dexNums": [
         "1507",
+        "2030",
         "134",
         "140",
         "1668",
@@ -934,6 +1050,7 @@
         "1195",
         "1194",
         "1196",
+        "2090",
         "1574"
       ]
     },
@@ -944,6 +1061,7 @@
       "dexNums": [
         "1381",
         "092",
+        "1916",
         "260",
         "1537",
         "1450"
@@ -955,6 +1073,8 @@
       "name": "Nos cousins humains",
       "dexNums": [
         "627",
+        "1825",
+        "1838",
         "591",
         "593",
         "481",
@@ -1010,7 +1130,9 @@
       "icon": "crown",
       "name": "Les palais",
       "dexNums": [
+        "1860",
         "1599",
+        "1950",
         "978",
         "174",
         "979",
@@ -1052,7 +1174,10 @@
         "417",
         "1586",
         "199",
-        "1488"
+        "1488",
+        "2009",
+        "1960",
+        "2010"
       ]
     },
     {
@@ -1062,6 +1187,7 @@
       "dexNums": [
         "1637",
         "1107",
+        "1983",
         "1652"
       ]
     },
@@ -1070,10 +1196,13 @@
       "icon": "book",
       "name": "Les premiers lieux de savoir",
       "dexNums": [
+        "1856",
         "876",
         "1609",
         "066",
+        "2018",
         "682",
+        "2052",
         "238"
       ]
     },
@@ -1084,6 +1213,7 @@
       "dexNums": [
         "1394",
         "1345",
+        "1832",
         "467",
         "1605",
         "1632"
@@ -1110,7 +1240,10 @@
         "407",
         "263",
         "186",
-        "1613"
+        "2017",
+        "2031",
+        "1613",
+        "2104"
       ]
     },
     {
@@ -1118,11 +1251,23 @@
       "icon": "wheat",
       "name": "Boissons et denrées",
       "dexNums": [
+        "1833",
+        "1834",
         "1583",
+        "1845",
+        "2028",
+        "1801",
+        "2012",
+        "2022",
         "1608",
         "664",
         "324",
-        "1732"
+        "1777",
+        "2029",
+        "1778",
+        "1929",
+        "1732",
+        "1982"
       ]
     },
     {
@@ -1133,7 +1278,8 @@
         "854",
         "1601",
         "172",
-        "068"
+        "068",
+        "1754"
       ]
     },
     {
@@ -1155,14 +1301,18 @@
       "icon": "star",
       "name": "Les grandes mosquées",
       "dexNums": [
+        "1792",
+        "1791",
         "122",
         "850",
         "1413",
         "1714",
+        "2015",
         "515",
         "497",
         "1629",
-        "501"
+        "501",
+        "1977"
       ]
     },
     {
@@ -1175,8 +1325,13 @@
         "276",
         "1634",
         "286",
+        "1892",
+        "2005",
+        "2125",
         "325",
-        "046"
+        "1929",
+        "046",
+        "2096"
       ]
     },
     {
@@ -1196,13 +1351,16 @@
       "name": "Esclavage et abolitions",
       "dexNums": [
         "1630",
+        "2124",
+        "1887",
         "1724",
         "1446",
         "1471",
         "043",
         "589",
         "1641",
-        "1644"
+        "1644",
+        "1814"
       ]
     },
     {
@@ -1211,6 +1369,7 @@
       "name": "Les Lumières",
       "dexNums": [
         "1689",
+        "1815",
         "420",
         "1060",
         "1624"
@@ -1245,7 +1404,12 @@
       "dexNums": [
         "894",
         "1659",
-        "093"
+        "1963",
+        "906",
+        "1759",
+        "889",
+        "093",
+        "1756"
       ]
     },
     {
@@ -1257,9 +1421,14 @@
         "1058",
         "1643",
         "1061",
+        "1781",
         "1066",
         "447",
-        "1706"
+        "1706",
+        "1768",
+        "1962",
+        "1769",
+        "1938"
       ]
     },
     {
@@ -1268,11 +1437,14 @@
       "name": "La littérature jeunesse",
       "dexNums": [
         "1524",
+        "1735",
         "1068",
         "1071",
         "1693",
         "1072",
         "1645",
+        "1770",
+        "1742",
         "450"
       ]
     },
@@ -1282,11 +1454,14 @@
       "name": "Les grands opéras",
       "dexNums": [
         "489",
+        "1956",
         "813",
         "1091",
+        "1939",
         "1093",
         "1651",
-        "1092"
+        "1092",
+        "1779"
       ]
     },
     {
@@ -1296,8 +1471,10 @@
       "dexNums": [
         "1429",
         "287",
+        "2074",
         "1160",
         "1164",
+        "1896",
         "1679"
       ]
     },
@@ -1319,8 +1496,10 @@
       "name": "La Révolution française",
       "dexNums": [
         "1520",
+        "1743",
         "042",
         "418",
+        "1933",
         "1684",
         "1107",
         "960",
@@ -1334,6 +1513,7 @@
       "name": "Léonard de Vinci",
       "dexNums": [
         "1000",
+        "1760",
         "904",
         "1685",
         "154",
@@ -1359,11 +1539,14 @@
       "name": "Rome impériale",
       "dexNums": [
         "991",
+        "2062",
         "1694",
+        "2057",
         "1703",
         "1170",
         "997",
-        "1431"
+        "1431",
+        "2001"
       ]
     },
     {
@@ -1373,9 +1556,14 @@
       "dexNums": [
         "1003",
         "1057",
+        "2121",
         "822",
         "1688",
-        "797"
+        "1886",
+        "797",
+        "1957",
+        "1766",
+        "1767"
       ]
     },
     {
@@ -1408,6 +1596,7 @@
       "name": "La bande dessinée",
       "dexNums": [
         "1690",
+        "1737",
         "1691",
         "1692"
       ]
@@ -1418,7 +1607,9 @@
       "name": "Les grandes salles de spectacle",
       "dexNums": [
         "1591",
+        "2121",
         "1705",
+        "1751",
         "983"
       ]
     },
@@ -1431,7 +1622,13 @@
         "484",
         "1386",
         "648",
-        "1374"
+        "1374",
+        "187",
+        "2126",
+        "525",
+        "1884",
+        "1829",
+        "1762"
       ]
     },
     {
@@ -1453,7 +1650,13 @@
         "1545",
         "258",
         "1731",
-        "1730"
+        "1775",
+        "2115",
+        "1730",
+        "1738",
+        "1811",
+        "1961",
+        "1776"
       ]
     },
     {
@@ -1465,8 +1668,10 @@
         "1005",
         "378",
         "1719",
+        "1828",
         "245",
         "077",
+        "1894",
         "039",
         "1400"
       ]
@@ -1478,19 +1683,23 @@
       "dexNums": [
         "985",
         "1721",
+        "1972",
         "984"
       ]
     },
     {
       "id": "istanbul",
       "icon": "pin",
-      "name": "Istanbul, de Byzance à Constantinople",
+      "name": "De Byzance à Istanbul",
       "dexNums": [
         "1597",
         "644",
         "117",
+        "1864",
+        "1876",
         "031",
         "1712",
+        "1895",
         "515",
         "497"
       ]
@@ -1502,10 +1711,747 @@
       "dexNums": [
         "307",
         "231",
+        "1881",
+        "1880",
         "344",
         "1186",
         "355",
         "1725"
+      ]
+    },
+    {
+      "id": "japonpop",
+      "icon": "star",
+      "name": "Pop culture japonaise",
+      "dexNums": [
+        "1798",
+        "1804",
+        "1981",
+        "1717",
+        "1797",
+        "1692",
+        "1718",
+        "1928",
+        "1740",
+        "2093",
+        "1799"
+      ]
+    },
+    {
+      "id": "rome",
+      "icon": "laurel",
+      "name": "Rome, la Ville éternelle",
+      "dexNums": [
+        "1588",
+        "666",
+        "1745",
+        "1171",
+        "164",
+        "1850",
+        "1429",
+        "168",
+        "498",
+        "1747",
+        "1847",
+        "845",
+        "1746",
+        "1589",
+        "1849",
+        "1499",
+        "857",
+        "1619"
+      ]
+    },
+    {
+      "id": "chateaux",
+      "icon": "crown",
+      "name": "Les châteaux",
+      "dexNums": [
+        "1870",
+        "1748",
+        "853",
+        "483",
+        "1993",
+        "1504",
+        "1992",
+        "1786",
+        "1749",
+        "858",
+        "2051",
+        "977",
+        "2024",
+        "174",
+        "1419"
+      ]
+    },
+    {
+      "id": "paris",
+      "icon": "pin",
+      "name": "Paris",
+      "dexNums": [
+        "1852",
+        "1599",
+        "1696",
+        "172",
+        "2052",
+        "2119",
+        "1951",
+        "1494",
+        "982",
+        "1647",
+        "1751",
+        "047",
+        "1752",
+        "1655",
+        "1947",
+        "1931"
+      ]
+    },
+    {
+      "id": "impressionnistes",
+      "icon": "paint",
+      "name": "Les impressionnistes",
+      "dexNums": [
+        "892",
+        "138",
+        "314",
+        "910",
+        "911",
+        "1758",
+        "939",
+        "2038",
+        "908"
+      ]
+    },
+    {
+      "id": "mozart",
+      "icon": "music",
+      "name": "Mozart",
+      "dexNums": [
+        "1008",
+        "1956",
+        "1734",
+        "813",
+        "1102",
+        "1091",
+        "541"
+      ]
+    },
+    {
+      "id": "venise",
+      "icon": "anchor",
+      "name": "Venise, la Sérénissime",
+      "dexNums": [
+        "852",
+        "211",
+        "1879",
+        "1753",
+        "1188",
+        "696",
+        "1948",
+        "1946"
+      ]
+    },
+    {
+      "id": "londres",
+      "icon": "pin",
+      "name": "Londres",
+      "dexNums": [
+        "853",
+        "1514",
+        "2121",
+        "1782",
+        "1952",
+        "287",
+        "975",
+        "1620",
+        "2044",
+        "981",
+        "987",
+        "1162"
+      ]
+    },
+    {
+      "id": "newyork",
+      "icon": "pin",
+      "name": "New York",
+      "dexNums": [
+        "1636",
+        "1299",
+        "2112",
+        "1808",
+        "083",
+        "1809",
+        "2116",
+        "1164",
+        "985",
+        "2113",
+        "1576",
+        "178"
+      ]
+    },
+    {
+      "id": "instruments",
+      "icon": "music",
+      "name": "Les instruments de musique",
+      "dexNums": [
+        "674",
+        "722",
+        "549",
+        "1414",
+        "834",
+        "542",
+        "458",
+        "548",
+        "629",
+        "1941",
+        "544",
+        "543",
+        "1819"
+      ]
+    },
+    {
+      "id": "roisdefrance",
+      "icon": "crown",
+      "name": "Les rois de France",
+      "dexNums": [
+        "560",
+        "2055",
+        "1764",
+        "123",
+        "1871",
+        "1604",
+        "1883",
+        "1519",
+        "800",
+        "1553"
+      ]
+    },
+    {
+      "id": "disney",
+      "icon": "star",
+      "name": "Disney",
+      "dexNums": [
+        "1731",
+        "1738",
+        "1806",
+        "1807",
+        "1903"
+      ]
+    },
+    {
+      "id": "apartheid",
+      "icon": "hand",
+      "name": "La lutte contre l'apartheid",
+      "dexNums": [
+        "1533",
+        "1904",
+        "1796",
+        "1795",
+        "1905",
+        "097"
+      ]
+    },
+    {
+      "id": "grandstrains",
+      "icon": "factory",
+      "name": "Les grands trains",
+      "dexNums": [
+        "426",
+        "2099",
+        "1785",
+        "395",
+        "1395",
+        "1682"
+      ]
+    },
+    {
+      "id": "sanctuairesjapon",
+      "icon": "candle",
+      "name": "Les sanctuaires du Japon",
+      "dexNums": [
+        "559",
+        "1802",
+        "479",
+        "1510",
+        "1509"
+      ]
+    },
+    {
+      "id": "nazisme",
+      "icon": "swords",
+      "name": "Le nazisme",
+      "dexNums": [
+        "1943",
+        "1944",
+        "1896",
+        "1897",
+        "1898",
+        "1942",
+        "1899",
+        "1900",
+        "1567",
+        "1901",
+        "1773",
+        "1202",
+        "2067",
+        "1902",
+        "1373",
+        "1478",
+        "2066",
+        "446"
+      ]
+    },
+    {
+      "id": "samourais",
+      "icon": "swords",
+      "name": "Les samouraïs",
+      "dexNums": [
+        "1362",
+        "1877",
+        "601",
+        "2020",
+        "584",
+        "2019",
+        "1893",
+        "261",
+        "078",
+        "1892"
+      ]
+    },
+    {
+      "id": "urss",
+      "icon": "flag",
+      "name": "L'Union soviétique",
+      "dexNums": [
+        "1440",
+        "1441",
+        "049",
+        "1971",
+        "1965",
+        "1203",
+        "1661",
+        "143",
+        "1915",
+        "052",
+        "237",
+        "2076",
+        "1670",
+        "152",
+        "2071",
+        "1439"
+      ]
+    },
+    {
+      "id": "mesopotamie",
+      "icon": "tablets",
+      "name": "La Mésopotamie",
+      "dexNums": [
+        "1835",
+        "009",
+        "564",
+        "723",
+        "566",
+        "1854",
+        "703",
+        "011",
+        "565"
+      ]
+    },
+    {
+      "id": "monnaies",
+      "icon": "chest",
+      "name": "Les grandes monnaies",
+      "dexNums": [
+        "703",
+        "182",
+        "228",
+        "326",
+        "1850",
+        "500",
+        "272",
+        "229",
+        "1318",
+        "273",
+        "022",
+        "161",
+        "211",
+        "638",
+        "1867",
+        "1868",
+        "206",
+        "778",
+        "285",
+        "511",
+        "305",
+        "1311",
+        "1570",
+        "1916",
+        "103"
+      ]
+    },
+    {
+      "id": "procheorient",
+      "icon": "swords",
+      "name": "Les guerres du Proche-Orient",
+      "dexNums": [
+        "1472",
+        "147",
+        "1578",
+        "1541",
+        "1922",
+        "1219",
+        "1973",
+        "1923",
+        "1474",
+        "1549",
+        "1921",
+        "1669",
+        "1550"
+      ]
+    },
+    {
+      "id": "gaule",
+      "icon": "laurel",
+      "name": "La Gaule",
+      "dexNums": [
+        "1853",
+        "517",
+        "1851",
+        "166",
+        "1695",
+        "846",
+        "1949",
+        "1852"
+      ]
+    },
+    {
+      "id": "mondeegeen",
+      "icon": "vase",
+      "name": "Le monde égéen",
+      "dexNums": [
+        "1372",
+        "197",
+        "1436",
+        "1857",
+        "1443"
+      ]
+    },
+    {
+      "id": "famines",
+      "icon": "wheat",
+      "name": "Les famines",
+      "dexNums": [
+        "663",
+        "637",
+        "687",
+        "300",
+        "091",
+        "322",
+        "1165",
+        "1976",
+        "1913"
+      ]
+    },
+    {
+      "id": "alexandre",
+      "icon": "crown",
+      "name": "Alexandre le Grand",
+      "dexNums": [
+        "990",
+        "365",
+        "017",
+        "1998",
+        "1995",
+        "1994",
+        "1841",
+        "2082",
+        "1996",
+        "1997"
+      ]
+    },
+    {
+      "id": "inventionschinoises",
+      "icon": "factory",
+      "name": "Les inventions chinoises",
+      "dexNums": [
+        "2027",
+        "870",
+        "1021",
+        "415",
+        "1023",
+        "2003",
+        "022",
+        "2095",
+        "278",
+        "2026"
+      ]
+    },
+    {
+      "id": "vetements",
+      "icon": "star",
+      "name": "Les vêtements",
+      "dexNums": [
+        "2009",
+        "1954",
+        "1453",
+        "2013",
+        "1449",
+        "1953",
+        "1818",
+        "1697",
+        "1945"
+      ]
+    },
+    {
+      "id": "artsmartiaux",
+      "icon": "swords",
+      "name": "Les arts martiaux",
+      "dexNums": [
+        "1394",
+        "2004",
+        "286",
+        "1822",
+        "2005",
+        "1364",
+        "192",
+        "494",
+        "605"
+      ]
+    },
+    {
+      "id": "prague",
+      "icon": "pin",
+      "name": "Prague",
+      "dexNums": [
+        "1870",
+        "1700",
+        "1406",
+        "2068",
+        "607",
+        "1970",
+        "1437",
+        "1969"
+      ]
+    },
+    {
+      "id": "murailles",
+      "icon": "column",
+      "name": "Les grandes murailles",
+      "dexNums": [
+        "016",
+        "1431",
+        "1504",
+        "2011",
+        "073"
+      ]
+    },
+    {
+      "id": "fondationsvilles",
+      "icon": "pin",
+      "name": "Fondations de villes",
+      "dexNums": [
+        "1588",
+        "1853",
+        "1841",
+        "1597",
+        "1873",
+        "1865",
+        "2014",
+        "307",
+        "232",
+        "805",
+        "803",
+        "291",
+        "1636",
+        "133",
+        "806",
+        "349"
+      ]
+    },
+    {
+      "id": "medecine",
+      "icon": "hand",
+      "name": "Les grandes avancées médicales",
+      "dexNums": [
+        "1122",
+        "1041",
+        "1048",
+        "176",
+        "1124",
+        "088",
+        "1045",
+        "149",
+        "1127"
+      ]
+    },
+    {
+      "id": "vangogh",
+      "icon": "paint",
+      "name": "Van Gogh",
+      "dexNums": [
+        "1016",
+        "2035",
+        "886",
+        "2036",
+        "1757",
+        "2037",
+        "885"
+      ]
+    },
+    {
+      "id": "berlin",
+      "icon": "pin",
+      "name": "Berlin",
+      "dexNums": [
+        "988",
+        "1214",
+        "713",
+        "1896",
+        "1898",
+        "1567",
+        "2033",
+        "1733",
+        "2034",
+        "053"
+      ]
+    },
+    {
+      "id": "moscou",
+      "icon": "pin",
+      "name": "Moscou",
+      "dexNums": [
+        "073",
+        "2070",
+        "220",
+        "859",
+        "2075",
+        "2073",
+        "2074",
+        "1705",
+        "1971"
+      ]
+    },
+    {
+      "id": "republique",
+      "icon": "book",
+      "name": "Les grandes lois de la République",
+      "dexNums": [
+        "1641",
+        "2039",
+        "2040",
+        "2041",
+        "2042"
+      ]
+    },
+    {
+      "id": "farwest",
+      "icon": "map",
+      "name": "Le Far West",
+      "dexNums": [
+        "348",
+        "1534",
+        "361",
+        "964",
+        "2111",
+        "2110",
+        "477"
+      ]
+    },
+    {
+      "id": "ereatomique",
+      "icon": "volcano",
+      "name": "L’âge atomique",
+      "dexNums": [
+        "1552",
+        "050",
+        "1918",
+        "2076",
+        "1157",
+        "152",
+        "099"
+      ]
+    },
+    {
+      "id": "sommets",
+      "icon": "map",
+      "name": "Les grands sommets",
+      "dexNums": [
+        "1265",
+        "1281",
+        "2084",
+        "1279",
+        "1260",
+        "1287"
+      ]
+    },
+    {
+      "id": "numerique",
+      "icon": "globe",
+      "name": "La révolution numérique",
+      "dexNums": [
+        "148",
+        "1034",
+        "480",
+        "2114",
+        "1035",
+        "1305",
+        "153",
+        "1678"
+      ]
+    },
+    {
+      "id": "naufrages",
+      "icon": "ship",
+      "name": "Les naufrages",
+      "dexNums": [
+        "2047",
+        "1958",
+        "888",
+        "177",
+        "1156",
+        "2091",
+        "1168"
+      ]
+    },
+    {
+      "id": "imprimerie",
+      "icon": "book",
+      "name": "L’imprimerie",
+      "dexNums": [
+        "2003",
+        "2095",
+        "600",
+        "681",
+        "032",
+        "2048",
+        "420",
+        "1049"
+      ]
+    },
+    {
+      "id": "yougoslavie",
+      "icon": "flag",
+      "name": "La Yougoslavie",
+      "dexNums": [
+        "2069",
+        "1573",
+        "1701",
+        "1666",
+        "1218",
+        "1926"
+      ]
+    },
+    {
+      "id": "luttes",
+      "icon": "swords",
+      "name": "Les luttes traditionnelles",
+      "dexNums": [
+        "640",
+        "406",
+        "286",
+        "2107",
+        "868"
       ]
     }
   ],
@@ -5004,6 +5950,3270 @@
       "to": "035",
       "kind": "suite",
       "why": "Le temple est détruit après la conquête de Tenochtitlán par Cortés."
+    },
+    {
+      "from": "1736",
+      "to": "889",
+      "kind": "creation",
+      "why": "Dalí peint La Persistance de la mémoire."
+    },
+    {
+      "from": "1743",
+      "to": "042",
+      "kind": "perso",
+      "why": "Député aux États généraux puis membre du Comité de salut public, Robespierre est l'un des acteurs centraux de la Révolution."
+    },
+    {
+      "from": "1743",
+      "to": "1553",
+      "kind": "perso",
+      "why": "Robespierre se prononce pour la condamnation du roi lors de son procès."
+    },
+    {
+      "from": "1171",
+      "to": "1744",
+      "kind": "partie",
+      "why": "Le passage du Rubicon ouvre la guerre civile entre César et Pompée, un épisode de la crise finale de la République romaine."
+    },
+    {
+      "from": "1744",
+      "to": "164",
+      "kind": "suite",
+      "why": "La guerre civile ouverte par le passage du Rubicon porte César au pouvoir, jusqu'à son assassinat cinq ans plus tard."
+    },
+    {
+      "from": "166",
+      "to": "1744",
+      "kind": "suite",
+      "why": "Après la conquête des Gaules, César revient à la tête d'une armée aguerrie que le Sénat lui demande de licencier."
+    },
+    {
+      "from": "1733",
+      "to": "053",
+      "kind": "suite",
+      "why": "Le mur dressé en 1961 est ouvert le 9 novembre 1989."
+    },
+    {
+      "from": "988",
+      "to": "1733",
+      "kind": "lieu",
+      "why": "Dès 1961, la porte de Brandebourg se retrouve enfermée dans la zone frontière du mur."
+    },
+    {
+      "from": "1008",
+      "to": "1734",
+      "kind": "creation",
+      "why": "Mozart compose la Petite musique de nuit."
+    },
+    {
+      "from": "1753",
+      "to": "852",
+      "kind": "lieu",
+      "why": "La basilique Saint-Marc jouxte le palais : c'était la chapelle du doge."
+    },
+    {
+      "from": "1753",
+      "to": "1188",
+      "kind": "partie",
+      "why": "Le palais des Doges est le siège du gouvernement de la République de Venise."
+    },
+    {
+      "from": "1731",
+      "to": "1738",
+      "kind": "creation",
+      "why": "Walt Disney crée Mickey avec l'animateur Ub Iwerks"
+    },
+    {
+      "from": "1747",
+      "to": "168",
+      "kind": "lieu",
+      "why": "Autre grand édifice de spectacle de Rome, où les empereurs offrent aussi des jeux publics."
+    },
+    {
+      "from": "1747",
+      "to": "1589",
+      "kind": "lieu",
+      "why": "Le cirque s'étend au pied du Palatin, à quelques centaines de mètres du Forum."
+    },
+    {
+      "from": "1747",
+      "to": "1429",
+      "kind": "lieu",
+      "why": "En 64, l'incendie éclate à l'extrémité du Circus Maximus et ravage ses gradins et ses boutiques."
+    },
+    {
+      "from": "999",
+      "to": "1748",
+      "kind": "creation",
+      "why": "Guillaume le Conquérant fait bâtir la forteresse de Windsor vers 1070."
+    },
+    {
+      "from": "023",
+      "to": "1748",
+      "kind": "suite",
+      "why": "La conquête normande ouverte à Hastings s'accompagne de la construction de forteresses, dont Windsor."
+    },
+    {
+      "from": "1739",
+      "to": "1462",
+      "kind": "suite",
+      "why": "Le premier moonwalk télévisé (Motown 25, 1983) est dansé sur Billie Jean, single de l'album Thriller."
+    },
+    {
+      "from": "1745",
+      "to": "945",
+      "kind": "lieu",
+      "why": "Les révoltés de Spartacus sont crucifiés le long de la Via Appia, entre Capoue et Rome."
+    },
+    {
+      "from": "1746",
+      "to": "857",
+      "kind": "lieu",
+      "why": "Le château Saint-Ange est relié au Vatican et à la basilique Saint-Pierre par un passage fortifié, le Passetto."
+    },
+    {
+      "from": "1000",
+      "to": "1760",
+      "kind": "creation",
+      "why": "Léonard de Vinci a peint La Vierge aux rochers (POP, National Gallery)."
+    },
+    {
+      "from": "1016",
+      "to": "1757",
+      "kind": "creation",
+      "why": "Van Gogh peint sa chambre de la Maison jaune à Arles."
+    },
+    {
+      "from": "886",
+      "to": "1757",
+      "kind": "lieu",
+      "why": "Les Tournesols et La Chambre sont peints à Arles pour la même Maison jaune."
+    },
+    {
+      "from": "1751",
+      "to": "538",
+      "kind": "lieu",
+      "why": "Le Boléro de Ravel est créé comme ballet à l'Opéra de Paris, au Palais Garnier."
+    },
+    {
+      "from": "1752",
+      "to": "1430",
+      "kind": "lieu",
+      "why": "Le French cancan devient le spectacle phare du Moulin Rouge, qui le fait connaître dans le monde entier."
+    },
+    {
+      "from": "1763",
+      "to": "071",
+      "kind": "perso",
+      "why": "Les Rois Catholiques prennent Grenade."
+    },
+    {
+      "from": "1763",
+      "to": "033",
+      "kind": "perso",
+      "why": "Isabelle soutient le premier voyage de Colomb."
+    },
+    {
+      "from": "1763",
+      "to": "585",
+      "kind": "perso",
+      "why": "Inquisition espagnole établie sous les Rois Catholiques."
+    },
+    {
+      "from": "1763",
+      "to": "686",
+      "kind": "perso",
+      "why": "Bulle Inter caetera accordée aux Rois Catholiques."
+    },
+    {
+      "from": "1763",
+      "to": "610",
+      "kind": "perso",
+      "why": "Traité de Tordesillas signé par les Rois Catholiques et le Portugal."
+    },
+    {
+      "from": "1184",
+      "to": "1764",
+      "kind": "suite",
+      "why": "Fin des Carolingiens en Francie occidentale : élection d'Hugues Capet."
+    },
+    {
+      "from": "1622",
+      "to": "1749",
+      "kind": "perso",
+      "why": "Catherine de Médicis récupère Chenonceau à la mort d'Henri II et fait élever la galerie sur le pont du Cher."
+    },
+    {
+      "from": "1750",
+      "to": "1332",
+      "kind": "lieu",
+      "why": "Le pont Saint-Bénézet et le palais des papes forment ensemble le centre historique d'Avignon."
+    },
+    {
+      "from": "1762",
+      "to": "1560",
+      "kind": "perso",
+      "why": "À Bletchley Park, Turing conçoit la Bombe qui aide à casser les messages chiffrés par la machine Enigma."
+    },
+    {
+      "from": "1762",
+      "to": "1423",
+      "kind": "perso",
+      "why": "Turing joue un rôle clé dans le déchiffrement des messages allemands pendant la Seconde Guerre mondiale."
+    },
+    {
+      "from": "143",
+      "to": "1788",
+      "kind": "sujet",
+      "why": "La statue du Mamaïev Kourgane commémore la victoire soviétique de la bataille de Stalingrad."
+    },
+    {
+      "from": "1423",
+      "to": "1771",
+      "kind": "partie",
+      "why": "Crime de guerre commis contre des civils pendant la Seconde Guerre mondiale."
+    },
+    {
+      "from": "1423",
+      "to": "1772",
+      "kind": "partie",
+      "why": "Dernière grande offensive allemande sur le front de l'Ouest."
+    },
+    {
+      "from": "423",
+      "to": "1772",
+      "kind": "suite",
+      "why": "Après le Débarquement et la percée de l'été 1944, les Alliés atteignent la frontière allemande, où l'Allemagne contre-attaque dans les Ardennes."
+    },
+    {
+      "from": "1782",
+      "to": "853",
+      "kind": "lieu",
+      "why": "Les joyaux de la Couronne sont exposés à la Tour de Londres (Jewel House, Waterloo Barracks)."
+    },
+    {
+      "from": "1527",
+      "to": "1782",
+      "kind": "partie",
+      "why": "Le Koh-i-Noor est serti sur la couronne de la reine Elizabeth, l'une des pièces des joyaux de la Couronne."
+    },
+    {
+      "from": "258",
+      "to": "1775",
+      "kind": "suite",
+      "why": "Après les premières projections publiques, le cinématographe passe de la prise de vue documentaire au spectacle de fiction truqué."
+    },
+    {
+      "from": "002",
+      "to": "1783",
+      "kind": "cause",
+      "why": "Le traité de Versailles contient, en sa partie I, le Pacte qui crée la Société des Nations."
+    },
+    {
+      "from": "1783",
+      "to": "146",
+      "kind": "suite",
+      "why": "L'ONU, fondée par la Charte des Nations unies, succède à la Société des Nations."
+    },
+    {
+      "from": "1715",
+      "to": "1783",
+      "kind": "perso",
+      "why": "Hailé Sélassié plaide devant l'Assemblée de la Société des Nations à Genève contre l'invasion italienne de l'Éthiopie."
+    },
+    {
+      "from": "1054",
+      "to": "1774",
+      "kind": "sujet",
+      "why": "La Chanson de Roland transforme en épopée l'embuscade de Roncevaux, où les Basques deviennent des Sarrasins."
+    },
+    {
+      "from": "1731",
+      "to": "1807",
+      "kind": "perso",
+      "why": "Walt Disney conçoit et fait construire le parc, ouvert en 1955 sous sa direction."
+    },
+    {
+      "from": "083",
+      "to": "1808",
+      "kind": "lieu",
+      "why": "Même port de New York : la statue est inaugurée en 1886, trois ans après l'ouverture du pont."
+    },
+    {
+      "from": "1533",
+      "to": "1795",
+      "kind": "suite",
+      "why": "L'apartheid et l'éducation bantoue sont le cadre direct du soulèvement des élèves de Soweto."
+    },
+    {
+      "from": "1533",
+      "to": "1796",
+      "kind": "suite",
+      "why": "La prison politique de Robben Island enferme les opposants au régime d'apartheid."
+    },
+    {
+      "from": "1796",
+      "to": "097",
+      "kind": "perso",
+      "why": "Nelson Mandela, détenu sur l'île de 1964 à 1982, est investi président en 1994."
+    },
+    {
+      "from": "270",
+      "to": "1805",
+      "kind": "suite",
+      "why": "L'invasion vise à renverser le régime issu de la Révolution cubaine."
+    },
+    {
+      "from": "1727",
+      "to": "1805",
+      "kind": "perso",
+      "why": "Fidel Castro dirige la riposte cubaine contre le débarquement."
+    },
+    {
+      "from": "1805",
+      "to": "448",
+      "kind": "suite",
+      "why": "Un an et demi après l'échec du débarquement, Cuba est au cœur de la crise des missiles."
+    },
+    {
+      "from": "1731",
+      "to": "1806",
+      "kind": "creation",
+      "why": "Le studio de Walt Disney produit Blanche-Neige et les Sept Nains."
+    },
+    {
+      "from": "1735",
+      "to": "1806",
+      "kind": "sujet",
+      "why": "Le film adapte un conte du recueil des frères Grimm."
+    },
+    {
+      "from": "048",
+      "to": "1793",
+      "kind": "partie",
+      "why": "La révolte arabe est un front de la Première Guerre mondiale contre l'Empire ottoman, allié de l'Allemagne."
+    },
+    {
+      "from": "1322",
+      "to": "1793",
+      "kind": "lieu",
+      "why": "La révolte est déclenchée à La Mecque, ville du pèlerinage."
+    },
+    {
+      "from": "849",
+      "to": "1791",
+      "kind": "lieu",
+      "why": "Le Dôme du Rocher et la mosquée al-Aqsa s'élèvent sur la même esplanade."
+    },
+    {
+      "from": "1361",
+      "to": "1791",
+      "kind": "lieu",
+      "why": "Le Mur des Lamentations soutient l'esplanade où se dresse la mosquée al-Aqsa."
+    },
+    {
+      "from": "473",
+      "to": "1791",
+      "kind": "perso",
+      "why": "Saladin reprend la mosquée aux Francs en 1187."
+    },
+    {
+      "from": "1516",
+      "to": "1791",
+      "kind": "partie",
+      "why": "La mosquée est bâtie sous les califes omeyyades Abd al-Malik et al-Walid."
+    },
+    {
+      "from": "020",
+      "to": "1792",
+      "kind": "suite",
+      "why": "Arrivé à Médine après l'Hégire, Mahomet y bâtit sa mosquée."
+    },
+    {
+      "from": "319",
+      "to": "1792",
+      "kind": "lieu",
+      "why": "La Charte de Médine et la mosquée du Prophète datent de la même année, dans la même ville."
+    },
+    {
+      "from": "114",
+      "to": "1780",
+      "kind": "cause",
+      "why": "Le texte bilingue de la pierre de Rosette sert de base au déchiffrement de Champollion."
+    },
+    {
+      "from": "1780",
+      "to": "1490",
+      "kind": "sujet",
+      "why": "Le déchiffrement de Champollion rend de nouveau lisible l'écriture hiéroglyphique."
+    },
+    {
+      "from": "1579",
+      "to": "1790",
+      "kind": "suite",
+      "why": "Le Second Temple succède au temple attribué à Salomon, détruit en 587 ou 586 av. J.-C. ; sa destruction clôt l'histoire des deux Temples."
+    },
+    {
+      "from": "1361",
+      "to": "1790",
+      "kind": "lieu",
+      "why": "Le Mur des Lamentations est un vestige du mur de soutènement de l'esplanade du Second Temple."
+    },
+    {
+      "from": "1790",
+      "to": "1388",
+      "kind": "suite",
+      "why": "Après la chute de Jérusalem, Masada reste l'un des derniers bastions de la révolte et tombe en 73 ou 74."
+    },
+    {
+      "from": "1801",
+      "to": "324",
+      "kind": "suite",
+      "why": "La boisson attestée sous les Han devient, bien plus tard au Japon, un rite : la cérémonie du thé."
+    },
+    {
+      "from": "1801",
+      "to": "1172",
+      "kind": "partie",
+      "why": "Le plus ancien thé connu a été enterré avec l'empereur Jing, souverain des Han occidentaux."
+    },
+    {
+      "from": "1802",
+      "to": "559",
+      "kind": "partie",
+      "why": "Le sanctuaire est l'un des grands lieux de culte du shintoïsme, voué au kami Inari."
+    },
+    {
+      "from": "1545",
+      "to": "1811",
+      "kind": "perso",
+      "why": "Charlie Chaplin reçoit un prix spécial pour Le Cirque lors de cette première cérémonie."
+    },
+    {
+      "from": "094",
+      "to": "1812",
+      "kind": "suite",
+      "why": "Apollo 13 est une mission lunaire du même programme, lancée après Apollo 11."
+    },
+    {
+      "from": "1815",
+      "to": "1028",
+      "kind": "perso",
+      "why": "Franklin propose une tige mise à la terre pour protéger les bâtiments de la foudre."
+    },
+    {
+      "from": "1815",
+      "to": "041",
+      "kind": "perso",
+      "why": "Franklin siège au comité de rédaction de la Déclaration d'indépendance et la signe."
+    },
+    {
+      "from": "1815",
+      "to": "131",
+      "kind": "perso",
+      "why": "Franklin est délégué à la Convention de Philadelphie et signe la Constitution."
+    },
+    {
+      "from": "1815",
+      "to": "1210",
+      "kind": "perso",
+      "why": "Franklin négocie et signe à Paris le traité qui reconnaît l'indépendance américaine."
+    },
+    {
+      "from": "1551",
+      "to": "1813",
+      "kind": "lieu",
+      "why": "Hubble décolle du même pas de tir 39B du Kennedy Space Center ; l'accident de Challenger retarde son lancement."
+    },
+    {
+      "from": "478",
+      "to": "1813",
+      "kind": "sujet",
+      "why": "Le télescope porte le nom d'Edwin Hubble et contribue à mesurer précisément le taux d'expansion de l'Univers."
+    },
+    {
+      "from": "1012",
+      "to": "1814",
+      "kind": "perso",
+      "why": "Abraham Lincoln signe la proclamation à la Maison-Blanche."
+    },
+    {
+      "from": "1814",
+      "to": "388",
+      "kind": "partie",
+      "why": "Mesure de guerre prise par Lincoln pendant la guerre de Sécession."
+    },
+    {
+      "from": "150",
+      "to": "1814",
+      "kind": "sujet",
+      "why": "Le discours « I Have a Dream », prononcé au centenaire, s'ouvre sur la proclamation de Lincoln."
+    },
+    {
+      "from": "543",
+      "to": "1819",
+      "kind": "suite",
+      "why": "La guitare électrique prolonge la guitare moderne en captant la vibration des cordes par un micro."
+    },
+    {
+      "from": "1819",
+      "to": "1080",
+      "kind": "cause",
+      "why": "La guitare électrique, mise au point dans les années 1930, devient l'instrument central du rock'n'roll naissant."
+    },
+    {
+      "from": "1080",
+      "to": "1820",
+      "kind": "suite",
+      "why": "Le twist est l'une des danses portées par la vague du rock'n'roll."
+    },
+    {
+      "from": "1809",
+      "to": "083",
+      "kind": "lieu",
+      "why": "La Statue de la Liberté se dresse à quelques centaines de mètres, dans le même port ; les deux sites forment le Statue of Liberty National Monument."
+    },
+    {
+      "from": "1810",
+      "to": "989",
+      "kind": "lieu",
+      "why": "Les deux édifices fédéraux de Washington sont incendiés par les troupes britanniques en 1814."
+    },
+    {
+      "from": "1009",
+      "to": "1810",
+      "kind": "perso",
+      "why": "George Washington pose la pierre angulaire du Capitole le 18 septembre 1793."
+    },
+    {
+      "from": "1485",
+      "to": "1777",
+      "kind": "suite",
+      "why": "Le champagne est un vin de raisin rendu effervescent par une seconde fermentation en bouteille"
+    },
+    {
+      "from": "361",
+      "to": "1818",
+      "kind": "lieu",
+      "why": "Levi Strauss s'installe à San Francisco en pleine ruée vers l'or ; c'est là que sa maison produit le pantalon riveté breveté en 1873"
+    },
+    {
+      "from": "1456",
+      "to": "1830",
+      "kind": "partie",
+      "why": "L'offensive du Têt est un épisode de la guerre du Viêt Nam."
+    },
+    {
+      "from": "1832",
+      "to": "1605",
+      "kind": "suite",
+      "why": "Le moine Athanase, venu du mont Athos, fonde le Grand Météore vers le milieu du XIVe siècle."
+    },
+    {
+      "from": "1182",
+      "to": "1832",
+      "kind": "partie",
+      "why": "La Grande Laure de l'Athos est fondée avec l'aide de Nicéphore Phocas, général byzantin devenu empereur."
+    },
+    {
+      "from": "1005",
+      "to": "1828",
+      "kind": "creation",
+      "why": "Akbar fait bâtir Fatehpur Sikri à partir de 1571 (UCLA « built at the orders of the Mughal Emperor Akbar »)."
+    },
+    {
+      "from": "077",
+      "to": "1828",
+      "kind": "lieu",
+      "why": "Les débats interreligieux de l'Ibadat Khana, d'où naît le Sulh-i-kul, se tiennent à Fatehpur Sikri."
+    },
+    {
+      "from": "131",
+      "to": "1823",
+      "kind": "lieu",
+      "why": "La Constitution est mise à l'abri dans le dépôt de Fort Knox pendant la Seconde Guerre mondiale."
+    },
+    {
+      "from": "041",
+      "to": "1823",
+      "kind": "lieu",
+      "why": "La Déclaration d'indépendance est mise à l'abri dans le dépôt de Fort Knox pendant la Seconde Guerre mondiale."
+    },
+    {
+      "from": "1822",
+      "to": "393",
+      "kind": "lieu",
+      "why": "La boxe ancêtre du muay-thaï se développe dans la capitale du royaume d'Ayutthaya, où les rois recrutent leurs gardes parmi les combattants."
+    },
+    {
+      "from": "1847",
+      "to": "1703",
+      "kind": "sujet",
+      "why": "La frise de la colonne raconte les guerres daciques de Trajan."
+    },
+    {
+      "from": "995",
+      "to": "1848",
+      "kind": "perso",
+      "why": "Hannibal conduit son armée et ses éléphants à travers les Alpes."
+    },
+    {
+      "from": "567",
+      "to": "1848",
+      "kind": "partie",
+      "why": "La traversée des Alpes ouvre la campagne d'Hannibal en Italie pendant la deuxième guerre punique."
+    },
+    {
+      "from": "1848",
+      "to": "108",
+      "kind": "suite",
+      "why": "Deux ans après avoir franchi les Alpes, Hannibal écrase les Romains à Cannes."
+    },
+    {
+      "from": "1745",
+      "to": "1849",
+      "kind": "lieu",
+      "why": "Les catacombes de Saint-Calixte bordent la voie Appienne."
+    },
+    {
+      "from": "991",
+      "to": "1850",
+      "kind": "perso",
+      "why": "La réforme monétaire d'Auguste fait du sesterce une grosse pièce de laiton."
+    },
+    {
+      "from": "179",
+      "to": "1839",
+      "kind": "lieu",
+      "why": "Les plus anciens fils de coton connus de l'Ancien Monde ont été trouvés dans une tombe de Mehrgarh."
+    },
+    {
+      "from": "1839",
+      "to": "111",
+      "kind": "suite",
+      "why": "La civilisation de l'Indus cultive et tisse le coton, dont Mehrgarh garde la première trace dans la région."
+    },
+    {
+      "from": "990",
+      "to": "1841",
+      "kind": "perso",
+      "why": "Alexandre le Grand décide la fondation de la ville qui porte son nom."
+    },
+    {
+      "from": "017",
+      "to": "1841",
+      "kind": "partie",
+      "why": "La fondation d'Alexandrie est un épisode de la campagne d'Égypte d'Alexandre, entre Tyr et Gaugamèles."
+    },
+    {
+      "from": "1841",
+      "to": "1181",
+      "kind": "suite",
+      "why": "La ville fondée par Alexandre devient la capitale de l'Égypte des Ptolémées."
+    },
+    {
+      "from": "1841",
+      "to": "1360",
+      "kind": "lieu",
+      "why": "La Bibliothèque est fondée dans cette même ville."
+    },
+    {
+      "from": "1841",
+      "to": "058",
+      "kind": "lieu",
+      "why": "Le Phare se dresse sur l'île de Pharos, face à la ville."
+    },
+    {
+      "from": "1841",
+      "to": "165",
+      "kind": "lieu",
+      "why": "Cléopâtre meurt à Alexandrie."
+    },
+    {
+      "from": "1842",
+      "to": "196",
+      "kind": "creation",
+      "why": "Les cités phéniciennes produisent et diffusent l'alphabet phénicien."
+    },
+    {
+      "from": "1842",
+      "to": "1178",
+      "kind": "creation",
+      "why": "Carthage est fondée par Tyr, cité phénicienne."
+    },
+    {
+      "from": "1833",
+      "to": "106",
+      "kind": "suite",
+      "why": "Le pain de céréales sauvages de Shubayqa précède d'au moins 4 000 ans la domestication des céréales au Croissant fertile (lien chronologique, pas causal)."
+    },
+    {
+      "from": "1835",
+      "to": "009",
+      "kind": "lieu",
+      "why": "L'écriture cunéiforme apparaît à Uruk, où l'on a retrouvé les plus anciennes tablettes connues."
+    },
+    {
+      "from": "1835",
+      "to": "565",
+      "kind": "lieu",
+      "why": "L'Épopée de Gilgamesh a pour héros le roi légendaire d'Uruk."
+    },
+    {
+      "from": "1835",
+      "to": "564",
+      "kind": "suite",
+      "why": "La grande ville de la période d'Uruk précède le système des cités-États sumériennes du IIIᵉ millénaire, dont Uruk fait partie."
+    },
+    {
+      "from": "1843",
+      "to": "1021",
+      "kind": "suite",
+      "why": "Le papier prend plus tard le relais du papyrus comme grand support de l'écriture, sans en dériver."
+    },
+    {
+      "from": "1844",
+      "to": "696",
+      "kind": "suite",
+      "why": "Des premières perles de verre au cristallin vénitien : le même matériau, porté des millénaires plus tard à un haut savoir-faire."
+    },
+    {
+      "from": "1844",
+      "to": "749",
+      "kind": "suite",
+      "why": "La coupe de Lycurgue montre jusqu'où les verriers romains ont poussé le matériau né sous forme de petites perles."
+    },
+    {
+      "from": "1695",
+      "to": "1851",
+      "kind": "perso",
+      "why": "Vercingétorix commande les Gaulois qui repoussent l'assaut de César devant Gergovie."
+    },
+    {
+      "from": "1851",
+      "to": "166",
+      "kind": "suite",
+      "why": "Quelques mois après son échec à Gergovie, César enferme Vercingétorix dans Alésia et le force à se rendre."
+    },
+    {
+      "from": "1846",
+      "to": "1321",
+      "kind": "perso",
+      "why": "Constantin promulgue l'édit de Milan avec Licinius."
+    },
+    {
+      "from": "1846",
+      "to": "195",
+      "kind": "perso",
+      "why": "Constantin réunit le concile de Nicée."
+    },
+    {
+      "from": "1846",
+      "to": "1597",
+      "kind": "creation",
+      "why": "Constantin fonde Constantinople, sa nouvelle capitale."
+    },
+    {
+      "from": "519",
+      "to": "1867",
+      "kind": "sujet",
+      "why": "Les plus anciennes mentions connues du rouble figurent sur des lettres sur écorce de bouleau de Novgorod."
+    },
+    {
+      "from": "1424",
+      "to": "1868",
+      "kind": "cause",
+      "why": "Capturé à Poitiers pendant la guerre de Cent Ans, Jean II le Bon crée le franc pour payer sa rançon."
+    },
+    {
+      "from": "024",
+      "to": "1863",
+      "kind": "suite",
+      "why": "Les vainqueurs de la Première croisade fondent le royaume juste après la prise de Jérusalem."
+    },
+    {
+      "from": "1863",
+      "to": "473",
+      "kind": "partie",
+      "why": "La reprise de Jérusalem par Saladin fait perdre au royaume sa capitale."
+    },
+    {
+      "from": "998",
+      "to": "1863",
+      "kind": "perso",
+      "why": "Saladin reprend Jérusalem au royaume."
+    },
+    {
+      "from": "1502",
+      "to": "1863",
+      "kind": "perso",
+      "why": "Richard Cœur de Lion reprend Acre, nouvelle capitale du royaume, lors de la troisième croisade."
+    },
+    {
+      "from": "1863",
+      "to": "1496",
+      "kind": "lieu",
+      "why": "Le Saint-Sépulcre est le sanctuaire central du royaume, à Jérusalem."
+    },
+    {
+      "from": "1864",
+      "to": "1597",
+      "kind": "lieu",
+      "why": "L'arme est fabriquée et employée pour défendre Constantinople."
+    },
+    {
+      "from": "1182",
+      "to": "1864",
+      "kind": "partie",
+      "why": "Le feu grégeois est l'arme secrète de la marine byzantine."
+    },
+    {
+      "from": "1853",
+      "to": "777",
+      "kind": "lieu",
+      "why": "Pythéas, navigateur né à Massalia"
+    },
+    {
+      "from": "1853",
+      "to": "1167",
+      "kind": "lieu",
+      "why": "même ville, Marseille"
+    },
+    {
+      "from": "1854",
+      "to": "723",
+      "kind": "lieu",
+      "why": "même site d'Ur, fouillé par Woolley"
+    },
+    {
+      "from": "848",
+      "to": "1856",
+      "kind": "lieu",
+      "why": "Le Temple d'Artémis et la bibliothèque de Celsus sont deux monuments d'Éphèse."
+    },
+    {
+      "from": "680",
+      "to": "1856",
+      "kind": "lieu",
+      "why": "Le concile se réunit à Éphèse, la cité de la bibliothèque de Celsus."
+    },
+    {
+      "from": "062",
+      "to": "1859",
+      "kind": "suite",
+      "why": "Les Zhou renversent les Shang vers 1046 av. J.-C."
+    },
+    {
+      "from": "1859",
+      "to": "112",
+      "kind": "suite",
+      "why": "Qin met fin à la lignée royale Zhou en 256 av. J.-C., puis unifie le pays en 221."
+    },
+    {
+      "from": "013",
+      "to": "1859",
+      "kind": "perso",
+      "why": "Confucius vit sous les Zhou de l'Est et idéalise les premiers rois zhou."
+    },
+    {
+      "from": "060",
+      "to": "1861",
+      "kind": "partie",
+      "why": "La grande stèle se dresse dans le champ des stèles de la capitale du royaume d'Aksoum."
+    },
+    {
+      "from": "062",
+      "to": "1862",
+      "kind": "partie",
+      "why": "Les os oraculaires sont gravés par les devins des rois Shang à Yinxu, leur dernière capitale."
+    },
+    {
+      "from": "1436",
+      "to": "1857",
+      "kind": "partie",
+      "why": "Le Masque d'Agamemnon provient des tombes royales du cercle A de Mycènes."
+    },
+    {
+      "from": "1443",
+      "to": "1857",
+      "kind": "sujet",
+      "why": "Selon la légende, la guerre de Troie est menée par les rois achéens, dont Agamemnon de Mycènes."
+    },
+    {
+      "from": "1180",
+      "to": "1858",
+      "kind": "suite",
+      "why": "Les Parthes arrachent l'Iran puis la Mésopotamie à l'Empire séleucide."
+    },
+    {
+      "from": "1858",
+      "to": "570",
+      "kind": "suite",
+      "why": "L'Empire sassanide succède aux Parthes en 224, quand Ardachir Iᵉʳ entre à Ctésiphon."
+    },
+    {
+      "from": "932",
+      "to": "1858",
+      "kind": "sujet",
+      "why": "La cuirasse de l'Auguste de Prima Porta montre un Parthe rendant les enseignes perdues par Crassus à Carrhes."
+    },
+    {
+      "from": "1871",
+      "to": "1470",
+      "kind": "perso",
+      "why": "Philippe le Bel fait arrêter les Templiers en 1307."
+    },
+    {
+      "from": "1871",
+      "to": "1332",
+      "kind": "perso",
+      "why": "Après son conflit avec Boniface VIII, la papauté s'installe à Avignon sous son influence avec Clément V."
+    },
+    {
+      "from": "366",
+      "to": "1872",
+      "kind": "cause",
+      "why": "L'empire prend naissance en 1428 sous la forme de cette triple alliance."
+    },
+    {
+      "from": "1872",
+      "to": "035",
+      "kind": "suite",
+      "why": "La conquête de Cortés et de ses alliés autochtones met fin à l'empire en 1521."
+    },
+    {
+      "from": "1872",
+      "to": "844",
+      "kind": "suite",
+      "why": "La vice-royauté de Nouvelle-Espagne succède à l'empire sur ses terres conquises."
+    },
+    {
+      "from": "1521",
+      "to": "1872",
+      "kind": "perso",
+      "why": "Moctezuma II règne sur l'empire à l'arrivée des Espagnols."
+    },
+    {
+      "from": "1872",
+      "to": "232",
+      "kind": "lieu",
+      "why": "Tenochtitlan est la capitale de l'empire."
+    },
+    {
+      "from": "1877",
+      "to": "601",
+      "kind": "partie",
+      "why": "Le régime de Kamakura repousse les deux invasions mongoles, aidé par des tempêtes."
+    },
+    {
+      "from": "1877",
+      "to": "162",
+      "kind": "lieu",
+      "why": "Le Grand Bouddha est érigé à Kamakura, ville-siège du shogunat."
+    },
+    {
+      "from": "1468",
+      "to": "1878",
+      "kind": "suite",
+      "why": "Les Yuan succèdent aux Song après la chute des Song du Sud."
+    },
+    {
+      "from": "1878",
+      "to": "1192",
+      "kind": "suite",
+      "why": "Les Ming succèdent aux Yuan en prenant Dadu."
+    },
+    {
+      "from": "1359",
+      "to": "1878",
+      "kind": "perso",
+      "why": "Kubilai Khan proclame la dynastie Yuan."
+    },
+    {
+      "from": "1183",
+      "to": "1878",
+      "kind": "partie",
+      "why": "La Chine des Yuan est l'un des États issus de l'Empire mongol."
+    },
+    {
+      "from": "1878",
+      "to": "638",
+      "kind": "partie",
+      "why": "Le chao est le papier-monnaie des Yuan."
+    },
+    {
+      "from": "1878",
+      "to": "027",
+      "kind": "partie",
+      "why": "Marco Polo séjourne à la cour des Yuan."
+    },
+    {
+      "from": "1881",
+      "to": "1186",
+      "kind": "perso",
+      "why": "Pachacutec lance l'expansion de l'Empire inca."
+    },
+    {
+      "from": "1881",
+      "to": "231",
+      "kind": "perso",
+      "why": "Le domaine de Machu Picchu est attribué à Pachacutec."
+    },
+    {
+      "from": "1881",
+      "to": "307",
+      "kind": "lieu",
+      "why": "Pachacutec fait rebâtir Cuzco en capitale impériale."
+    },
+    {
+      "from": "265",
+      "to": "1882",
+      "kind": "partie",
+      "why": "Le baptême du roi Nzinga a Nkuwu est un épisode de l'histoire du royaume du Kongo."
+    },
+    {
+      "from": "1883",
+      "to": "956",
+      "kind": "perso",
+      "why": "François Ier remporte la bataille de Marignan."
+    },
+    {
+      "from": "1883",
+      "to": "957",
+      "kind": "perso",
+      "why": "François Ier est fait prisonnier à la bataille de Pavie."
+    },
+    {
+      "from": "1883",
+      "to": "858",
+      "kind": "perso",
+      "why": "François Ier lance la construction de Chambord."
+    },
+    {
+      "from": "1883",
+      "to": "1000",
+      "kind": "perso",
+      "why": "François Ier accueille Léonard de Vinci à sa cour."
+    },
+    {
+      "from": "1883",
+      "to": "003",
+      "kind": "perso",
+      "why": "La Joconde est acquise par François Ier."
+    },
+    {
+      "from": "1883",
+      "to": "1621",
+      "kind": "perso",
+      "why": "Rival de Charles Quint, qui le retient captif après Pavie."
+    },
+    {
+      "from": "1885",
+      "to": "1886",
+      "kind": "perso",
+      "why": "Richelieu demande à l'Académie française de juger la pièce pendant la querelle du Cid."
+    },
+    {
+      "from": "1885",
+      "to": "958",
+      "kind": "perso",
+      "why": "Sous Richelieu, la France entre en guerre ouverte contre les Habsbourg pendant la guerre de Trente Ans."
+    },
+    {
+      "from": "1885",
+      "to": "1064",
+      "kind": "perso",
+      "why": "Le cardinal de Richelieu est l'adversaire des héros du roman de Dumas."
+    },
+    {
+      "from": "1869",
+      "to": "223",
+      "kind": "creation",
+      "why": "Justinien fait réviser et compiler le droit romain dans le Code Justinien."
+    },
+    {
+      "from": "1869",
+      "to": "117",
+      "kind": "creation",
+      "why": "Justinien fait reconstruire Sainte-Sophie après l'émeute de Nika."
+    },
+    {
+      "from": "1869",
+      "to": "346",
+      "kind": "perso",
+      "why": "L'émeute de Nika menace le trône de Justinien."
+    },
+    {
+      "from": "1869",
+      "to": "416",
+      "kind": "perso",
+      "why": "La peste qui porte son nom frappe l'empire sous son règne ; il en réchappe."
+    },
+    {
+      "from": "1869",
+      "to": "475",
+      "kind": "perso",
+      "why": "Théodora est l'épouse de Justinien et impératrice à ses côtés."
+    },
+    {
+      "from": "209",
+      "to": "1869",
+      "kind": "sujet",
+      "why": "Les mosaïques de San Vitale à Ravenne représentent Justinien et sa cour."
+    },
+    {
+      "from": "1870",
+      "to": "607",
+      "kind": "lieu",
+      "why": "La seconde défenestration de Prague a lieu au Château, dans la Chancellerie de Bohême."
+    },
+    {
+      "from": "1890",
+      "to": "035",
+      "kind": "perso",
+      "why": "Malintzin est l'interprète et la conseillère de Cortés pendant la conquête."
+    },
+    {
+      "from": "173",
+      "to": "1891",
+      "kind": "partie",
+      "why": "Épisode du premier tour du monde où Magellan est tué"
+    },
+    {
+      "from": "1891",
+      "to": "357",
+      "kind": "lieu",
+      "why": "Même archipel : la conquête espagnole des Philippines part de Cebu"
+    },
+    {
+      "from": "1892",
+      "to": "078",
+      "kind": "lieu",
+      "why": "Edo, capitale du shogunat fondé par Tokugawa Ieyasu"
+    },
+    {
+      "from": "1469",
+      "to": "1873",
+      "kind": "partie",
+      "why": "Al-Mansur fonde Bagdad, nouvelle capitale du califat abbasside."
+    },
+    {
+      "from": "1873",
+      "to": "412",
+      "kind": "lieu",
+      "why": "La Maison de la sagesse se trouve dans la Bagdad fondée par al-Mansur."
+    },
+    {
+      "from": "1873",
+      "to": "1607",
+      "kind": "lieu",
+      "why": "Même ville : le sac mongol détruit la Bagdad abbasside."
+    },
+    {
+      "from": "998",
+      "to": "1874",
+      "kind": "suite",
+      "why": "Les Mamelouks renversent la dynastie ayyoubide fondée par Saladin."
+    },
+    {
+      "from": "1874",
+      "to": "070",
+      "kind": "partie",
+      "why": "À Aïn Djalout, l'armée du sultanat mamelouk arrête l'avancée mongole."
+    },
+    {
+      "from": "1874",
+      "to": "1191",
+      "kind": "suite",
+      "why": "L'Empire ottoman conquiert le sultanat mamelouk et l'Égypte."
+    },
+    {
+      "from": "1863",
+      "to": "1874",
+      "kind": "suite",
+      "why": "Acre, dernier bastion du royaume, tombe aux mains des Mamelouks."
+    },
+    {
+      "from": "1358",
+      "to": "1874",
+      "kind": "perso",
+      "why": "Ibn Khaldoun est juge au Caire mamelouk."
+    },
+    {
+      "from": "066",
+      "to": "1874",
+      "kind": "lieu",
+      "why": "Al-Azhar se trouve au Caire, capitale du sultanat."
+    },
+    {
+      "from": "800",
+      "to": "1887",
+      "kind": "perso",
+      "why": "Louis XIV signe l'édit de mars 1685."
+    },
+    {
+      "from": "174",
+      "to": "1887",
+      "kind": "lieu",
+      "why": "L'édit est donné au château de Versailles."
+    },
+    {
+      "from": "1887",
+      "to": "1641",
+      "kind": "suite",
+      "why": "L'abolition de 1848 rend le Code noir caduc."
+    },
+    {
+      "from": "035",
+      "to": "1888",
+      "kind": "partie",
+      "why": "L'épidémie frappe Tenochtitlan pendant la conquête, entre la retraite espagnole de 1520 et le siège de 1521."
+    },
+    {
+      "from": "232",
+      "to": "1888",
+      "kind": "lieu",
+      "why": "La variole ravage Tenochtitlan à l'automne 1520."
+    },
+    {
+      "from": "1875",
+      "to": "121",
+      "kind": "partie",
+      "why": "La victoire d'Alp Arslan à Manzikert est un épisode de l'expansion seldjoukide vers l'Anatolie."
+    },
+    {
+      "from": "1711",
+      "to": "1875",
+      "kind": "perso",
+      "why": "Omar Khayyam travaille à la réforme du calendrier à la cour du sultan seldjoukide Malik Shah."
+    },
+    {
+      "from": "1182",
+      "to": "1876",
+      "kind": "partie",
+      "why": "La prise et le sac de Constantinople par les croisés en 1204 interrompent l'Empire byzantin jusqu'en 1261."
+    },
+    {
+      "from": "1188",
+      "to": "1876",
+      "kind": "partie",
+      "why": "Venise transporte la croisade, la détourne vers Zara puis Constantinople et en tire territoires et butin."
+    },
+    {
+      "from": "1876",
+      "to": "852",
+      "kind": "lieu",
+      "why": "Les chevaux de bronze pillés à Constantinople vont orner la basilique Saint-Marc."
+    },
+    {
+      "from": "1876",
+      "to": "644",
+      "kind": "lieu",
+      "why": "Les chevaux emportés à Venise ornaient probablement l'Hippodrome de Constantinople."
+    },
+    {
+      "from": "1876",
+      "to": "117",
+      "kind": "lieu",
+      "why": "Baudouin de Flandre est couronné premier empereur latin à Sainte-Sophie."
+    },
+    {
+      "from": "1901",
+      "to": "1202",
+      "kind": "suite",
+      "why": "Quelques mois après l'Anschluss, l'Allemagne, qui entoure désormais la Tchécoslovaquie sur trois côtés, ouvre la crise des Sudètes réglée à Munich."
+    },
+    {
+      "from": "1418",
+      "to": "1901",
+      "kind": "perso",
+      "why": "Freud quitte Vienne en 1938, après l'Anschluss."
+    },
+    {
+      "from": "1423",
+      "to": "1902",
+      "kind": "partie",
+      "why": "La conférence de Wannsee coordonne, en pleine guerre, l'extension de la Shoah à presque toute l'Europe."
+    },
+    {
+      "from": "1773",
+      "to": "1897",
+      "kind": "lieu",
+      "why": "Après la Nuit de cristal, des milliers d'hommes juifs sont internés à Dachau."
+    },
+    {
+      "from": "1897",
+      "to": "1373",
+      "kind": "suite",
+      "why": "Dachau, camp modèle ouvert en 1933, précède le système concentrationnaire dont Auschwitz devient le plus grand camp."
+    },
+    {
+      "from": "1896",
+      "to": "1897",
+      "kind": "cause",
+      "why": "Le décret pris après l'incendie du Reichstag permet d'interner sans jugement les opposants envoyés dans les premiers camps."
+    },
+    {
+      "from": "1418",
+      "to": "1898",
+      "kind": "perso",
+      "why": "Les livres de Sigmund Freud font partie des ouvrages brûlés."
+    },
+    {
+      "from": "1898",
+      "to": "1773",
+      "kind": "suite",
+      "why": "La persécution s'aggrave, de la destruction des livres au pogrom de la Nuit de cristal."
+    },
+    {
+      "from": "1900",
+      "to": "446",
+      "kind": "lieu",
+      "why": "Nuremberg, ville des congrès du parti nazi où ces lois sont adoptées, puis du procès des dirigeants nazis."
+    },
+    {
+      "from": "1900",
+      "to": "1773",
+      "kind": "suite",
+      "why": "Après l'exclusion légale des Juifs d'Allemagne, la Nuit de Cristal passe à la violence de masse."
+    },
+    {
+      "from": "1905",
+      "to": "097",
+      "kind": "suite",
+      "why": "Sa libération ouvre les négociations qui conduisent aux premières élections ouvertes à tous et à son investiture."
+    },
+    {
+      "from": "1796",
+      "to": "1905",
+      "kind": "suite",
+      "why": "Détenu à Robben Island puis à Pollsmoor et Victor-Verster, Mandela sort libre de cette dernière prison."
+    },
+    {
+      "from": "744",
+      "to": "1906",
+      "kind": "lieu",
+      "why": "Deux danses de la République dominicaine ; l'UNESCO cite le merengue parmi les genres fusionnés dans la bachata."
+    },
+    {
+      "from": "1907",
+      "to": "1673",
+      "kind": "suite",
+      "why": "Le cha-cha-cha, né à La Havane au début des années 1950, remplace le mambo comme danse latine dominante."
+    },
+    {
+      "from": "1908",
+      "to": "1910",
+      "kind": "cause",
+      "why": "Le zouk antillais compte, selon certains, parmi les influences de la kizomba, née du ralentissement du semba à Luanda."
+    },
+    {
+      "from": "1911",
+      "to": "662",
+      "kind": "lieu",
+      "why": "Antakya, l'ancienne Antioche, est de nouveau dévastée en 2023, comme lors du séisme d'Antioche de 526."
+    },
+    {
+      "from": "1441",
+      "to": "1919",
+      "kind": "perso",
+      "why": "Trotski, rival écarté par Staline, est tué par un agent soviétique."
+    },
+    {
+      "from": "1350",
+      "to": "1920",
+      "kind": "perso",
+      "why": "La mort de Gandhi, abattu par un nationaliste hindou."
+    },
+    {
+      "from": "051",
+      "to": "1920",
+      "kind": "suite",
+      "why": "Gandhi est assassiné quelques mois après l'indépendance, dans le climat de violences de la partition."
+    },
+    {
+      "from": "1879",
+      "to": "852",
+      "kind": "lieu",
+      "why": "Le carnaval a son cœur sur la place Saint-Marc, devant la basilique."
+    },
+    {
+      "from": "1879",
+      "to": "1753",
+      "kind": "lieu",
+      "why": "Le palais des Doges borde la place Saint-Marc, centre des festivités."
+    },
+    {
+      "from": "1188",
+      "to": "1879",
+      "kind": "partie",
+      "why": "Le carnaval est une fête officielle de la République de Venise, interdite à sa chute."
+    },
+    {
+      "from": "307",
+      "to": "1880",
+      "kind": "lieu",
+      "why": "Sacsayhuamán domine Cuzco, la capitale des Incas."
+    },
+    {
+      "from": "1186",
+      "to": "1880",
+      "kind": "partie",
+      "why": "Sacsayhuamán est un grand chantier des souverains de l'Empire inca."
+    },
+    {
+      "from": "1880",
+      "to": "355",
+      "kind": "lieu",
+      "why": "Le site tombe aux mains de Juan Pizarro pendant le siège de Cuzco."
+    },
+    {
+      "from": "095",
+      "to": "1923",
+      "kind": "cause",
+      "why": "La révolution affaiblit l'Iran, que l'Irak attaque dix-huit mois plus tard."
+    },
+    {
+      "from": "1923",
+      "to": "1474",
+      "kind": "suite",
+      "why": "Endetté par huit ans de guerre, l'Irak envahit le Koweït deux ans après le cessez-le-feu."
+    },
+    {
+      "from": "1765",
+      "to": "1924",
+      "kind": "perso",
+      "why": "Florence Nightingale soigne les blessés de la guerre de Crimée à Scutari."
+    },
+    {
+      "from": "1930",
+      "to": "1094",
+      "kind": "creation",
+      "why": "Tchaïkovski compose Le Lac des cygnes."
+    },
+    {
+      "from": "1930",
+      "to": "1095",
+      "kind": "creation",
+      "why": "Tchaïkovski compose Casse-Noisette."
+    },
+    {
+      "from": "1004",
+      "to": "1895",
+      "kind": "perso",
+      "why": "Soliman le Magnifique épouse officiellement Roxelane vers 1534"
+    },
+    {
+      "from": "1895",
+      "to": "1513",
+      "kind": "lieu",
+      "why": "Elle installe le harem au palais de Topkapı après l'incendie du Vieux Palais"
+    },
+    {
+      "from": "1895",
+      "to": "515",
+      "kind": "lieu",
+      "why": "Son mausolée se trouve à la mosquée Süleymaniye"
+    },
+    {
+      "from": "1423",
+      "to": "1927",
+      "kind": "partie",
+      "why": "Les attaques kamikazes sont une tactique japonaise de la guerre du Pacifique, à partir de la bataille du golfe de Leyte."
+    },
+    {
+      "from": "1894",
+      "to": "1400",
+      "kind": "lieu",
+      "why": "Le trône siège dans la salle des audiences privées du Fort Rouge jusqu'au pillage de Delhi."
+    },
+    {
+      "from": "1527",
+      "to": "1894",
+      "kind": "partie",
+      "why": "Selon le chroniqueur de la cour, le diamant compte parmi les gemmes serties sur le trône."
+    },
+    {
+      "from": "053",
+      "to": "1925",
+      "kind": "suite",
+      "why": "Même vague des révolutions de 1989 : le mur tombe en novembre, le régime roumain en décembre."
+    },
+    {
+      "from": "1573",
+      "to": "1926",
+      "kind": "suite",
+      "why": "La guerre du Kosovo est l'une des guerres de dislocation de la Yougoslavie."
+    },
+    {
+      "from": "190",
+      "to": "1926",
+      "kind": "lieu",
+      "why": "Même territoire : la bataille de 1389, mythe fondateur invoqué par Milošević, se livra au Kosovo."
+    },
+    {
+      "from": "1218",
+      "to": "1926",
+      "kind": "suite",
+      "why": "Après la paix de Dayton en Bosnie, le conflit yougoslave se déplace au Kosovo."
+    },
+    {
+      "from": "547",
+      "to": "1903",
+      "kind": "creation",
+      "why": "Hans Zimmer compose la partition du film, Oscar de la musique originale"
+    },
+    {
+      "from": "1533",
+      "to": "1904",
+      "kind": "cause",
+      "why": "La manifestation vise les lois sur les laissez-passer du régime d'apartheid"
+    },
+    {
+      "from": "1865",
+      "to": "225",
+      "kind": "lieu",
+      "why": "Le Dit du Genji est écrit à la cour de Heian-kyō"
+    },
+    {
+      "from": "1865",
+      "to": "157",
+      "kind": "lieu",
+      "why": "La Restauration Meiji est proclamée à Kyoto, peu avant le départ de la cour qui clôt plus de mille ans de capitale"
+    },
+    {
+      "from": "1451",
+      "to": "1865",
+      "kind": "lieu",
+      "why": "Le Protocole de Kyoto est signé dans l'ancienne capitale impériale"
+    },
+    {
+      "from": "1866",
+      "to": "159",
+      "kind": "lieu",
+      "why": "La plus ancienne mention invoquée se situe à la cour des Tang"
+    },
+    {
+      "from": "909",
+      "to": "1866",
+      "kind": "sujet",
+      "why": "Le tableau de Cézanne représente une partie de cartes"
+    },
+    {
+      "from": "1866",
+      "to": "1800",
+      "kind": "suite",
+      "why": "Le mahjong dérive des jeux de cartes chinois « prendre et rejeter »"
+    },
+    {
+      "from": "1021",
+      "to": "1866",
+      "kind": "cause",
+      "why": "Les cartes à jouer se diffusent avec le papier et l'impression sur bois"
+    },
+    {
+      "from": "1846",
+      "to": "229",
+      "kind": "creation",
+      "why": "Le solidus est frappé à partir de 309 sous Constantin."
+    },
+    {
+      "from": "237",
+      "to": "1917",
+      "kind": "lieu",
+      "why": "Le vol de Gagarine et le premier module de l'ISS, Zarya, décollent tous deux du cosmodrome de Baïkonour."
+    },
+    {
+      "from": "052",
+      "to": "1917",
+      "kind": "lieu",
+      "why": "Spoutnik 1 et le premier module de l'ISS partent tous deux de Baïkonour."
+    },
+    {
+      "from": "1423",
+      "to": "1918",
+      "kind": "partie",
+      "why": "Le bombardement de Nagasaki est un épisode de la Seconde Guerre mondiale."
+    },
+    {
+      "from": "1552",
+      "to": "1918",
+      "kind": "cause",
+      "why": "Le Projet Manhattan conçoit la bombe au plutonium Fat Man larguée sur Nagasaki."
+    },
+    {
+      "from": "050",
+      "to": "1918",
+      "kind": "suite",
+      "why": "Nagasaki est frappée trois jours après Hiroshima : second et dernier bombardement atomique."
+    },
+    {
+      "from": "520",
+      "to": "1918",
+      "kind": "lieu",
+      "why": "Même ville : Nagasaki, des martyrs de 1597 à la vallée d'Urakami, cœur catholique détruit en 1945."
+    },
+    {
+      "from": "1921",
+      "to": "1549",
+      "kind": "perso",
+      "why": "Rabin signe les accords d'Oslo, qui motivent son assassinat"
+    },
+    {
+      "from": "1921",
+      "to": "1541",
+      "kind": "perso",
+      "why": "Rabin est chef d'état-major pendant la guerre des Six Jours"
+    },
+    {
+      "from": "1541",
+      "to": "1922",
+      "kind": "suite",
+      "why": "L'Égypte et la Syrie attaquent pour reprendre le Sinaï et le Golan occupés depuis la guerre des Six Jours"
+    },
+    {
+      "from": "1922",
+      "to": "1445",
+      "kind": "cause",
+      "why": "L'embargo pétrolier arabe décidé pendant la guerre contribue au premier choc pétrolier"
+    },
+    {
+      "from": "1922",
+      "to": "134",
+      "kind": "lieu",
+      "why": "Le canal de Suez, franchi par les deux armées, est au cœur du front égyptien"
+    },
+    {
+      "from": "1578",
+      "to": "1922",
+      "kind": "lieu",
+      "why": "Deux guerres livrées autour du canal de Suez"
+    },
+    {
+      "from": "1922",
+      "to": "1219",
+      "kind": "suite",
+      "why": "Après la guerre, les négociations égypto-israéliennes mènent aux accords de Camp David"
+    },
+    {
+      "from": "1599",
+      "to": "1931",
+      "kind": "lieu",
+      "why": "La pyramide sert d'entrée au musée installé dans le palais du Louvre."
+    },
+    {
+      "from": "1380",
+      "to": "1932",
+      "kind": "perso",
+      "why": "Charles de Gaulle prononce l'appel à la BBC."
+    },
+    {
+      "from": "1423",
+      "to": "1932",
+      "kind": "partie",
+      "why": "Épisode de la Seconde Guerre mondiale, au moment de la défaite française."
+    },
+    {
+      "from": "784",
+      "to": "1834",
+      "kind": "suite",
+      "why": "Les faisselles rubanées appartiennent à des agriculteurs-éleveurs de bovins domestiqués : l'élevage laitier précède la fabrication de fromage."
+    },
+    {
+      "from": "049",
+      "to": "1915",
+      "kind": "suite",
+      "why": "Les républiques soviétiques nées de la révolution de 1917 s'unissent en URSS en 1922."
+    },
+    {
+      "from": "1915",
+      "to": "1439",
+      "kind": "partie",
+      "why": "La dissolution de décembre 1991 est l'épisode final de l'Union soviétique."
+    },
+    {
+      "from": "1440",
+      "to": "1915",
+      "kind": "perso",
+      "why": "Lénine dirige le gouvernement soviétique à la création de l'Union."
+    },
+    {
+      "from": "1441",
+      "to": "1915",
+      "kind": "perso",
+      "why": "Staline dirige l'URSS des années 1920 à 1953."
+    },
+    {
+      "from": "1915",
+      "to": "073",
+      "kind": "lieu",
+      "why": "Le Kremlin de Moscou est le siège du pouvoir soviétique."
+    },
+    {
+      "from": "1916",
+      "to": "260",
+      "kind": "suite",
+      "why": "Créé dix mois avant la République populaire de Chine, le renminbi en devient la monnaie."
+    },
+    {
+      "from": "991",
+      "to": "1850",
+      "kind": "creation",
+      "why": "La réforme monétaire d'Auguste fait du sesterce une grosse pièce de laiton."
+    },
+    {
+      "from": "1843",
+      "to": "010",
+      "kind": "sujet",
+      "why": "Les plus anciens papyrus écrits, le journal de Merer, notent le transport des pierres de la Grande Pyramide"
+    },
+    {
+      "from": "1186",
+      "to": "1881",
+      "kind": "partie",
+      "why": "Pachacutec lance l'expansion qui fait de l'État de Cuzco l'Empire inca."
+    },
+    {
+      "from": "1064",
+      "to": "1885",
+      "kind": "sujet",
+      "why": "Le roman de Dumas met en scène le cardinal de Richelieu comme adversaire des héros."
+    },
+    {
+      "from": "547",
+      "to": "1903",
+      "kind": "perso",
+      "why": "Hans Zimmer compose la musique du film, récompensée par un Oscar"
+    },
+    {
+      "from": "1902",
+      "to": "1373",
+      "kind": "suite",
+      "why": "Wannsee coordonne la déportation des Juifs d'Europe ; à partir de 1942, Auschwitz-Birkenau devient le plus grand centre de mise à mort de la « solution finale »."
+    },
+    {
+      "from": "1869",
+      "to": "223",
+      "kind": "perso",
+      "why": "Justinien fait réviser et compiler le droit romain dans ce recueil."
+    },
+    {
+      "from": "1869",
+      "to": "117",
+      "kind": "perso",
+      "why": "Justinien fait reconstruire Sainte-Sophie après l'émeute de Nika."
+    },
+    {
+      "from": "1182",
+      "to": "1869",
+      "kind": "partie",
+      "why": "Justinien règne sur l'Empire romain d'Orient depuis Constantinople."
+    },
+    {
+      "from": "1796",
+      "to": "1905",
+      "kind": "perso",
+      "why": "Détenu à Robben Island de 1964 à 1982, Nelson Mandela est libéré de la prison Victor-Verster en 1990."
+    },
+    {
+      "from": "1912",
+      "to": "1260",
+      "kind": "lieu",
+      "why": "Le séisme déclenche une avalanche meurtrière au camp de base de l'Everest."
+    },
+    {
+      "from": "1197",
+      "to": "1924",
+      "kind": "partie",
+      "why": "La guerre de Crimée oppose l'Empire russe à une coalition ottomane, française et britannique."
+    },
+    {
+      "from": "1948",
+      "to": "1946",
+      "kind": "perso",
+      "why": "Antonio Contin, neveu d'Antonio da Ponte, travaille au pont du Rialto puis conçoit le pont des Soupirs."
+    },
+    {
+      "from": "1956",
+      "to": "1939",
+      "kind": "sujet",
+      "why": "Mêmes personnages de Beaumarchais (Figaro, Almaviva, Rosine) : Les Noces suivent l'intrigue du Barbier, mais l'opéra de Mozart est antérieur à celui de Rossini."
+    },
+    {
+      "from": "1936",
+      "to": "1755",
+      "kind": "lieu",
+      "why": "même peintre (Millet), même plaine de Chailly près de Barbizon, même musée (Orsay)"
+    },
+    {
+      "from": "1949",
+      "to": "846",
+      "kind": "lieu",
+      "why": "L'amphithéâtre et l'aqueduc du pont du Gard appartiennent à la même ville antique de Nîmes."
+    },
+    {
+      "from": "498",
+      "to": "1949",
+      "kind": "lieu",
+      "why": "L'amphithéâtre de Nîmes est bâti pour accueillir les combats de gladiateurs et les chasses d'animaux."
+    },
+    {
+      "from": "1949",
+      "to": "168",
+      "kind": "lieu",
+      "why": "Le Colisée de Rome, achevé une dizaine d'années plus tôt, a pu servir de modèle aux arènes de Nîmes."
+    },
+    {
+      "from": "1332",
+      "to": "1950",
+      "kind": "lieu",
+      "why": "Le palais des Papes est la résidence bâtie pour la papauté installée à Avignon."
+    },
+    {
+      "from": "1950",
+      "to": "1750",
+      "kind": "lieu",
+      "why": "Le palais des Papes et le pont Saint-Bénézet sont deux monuments voisins d'Avignon."
+    },
+    {
+      "from": "1943",
+      "to": "1899",
+      "kind": "perso",
+      "why": "Des unités SS exécutent les chefs de la SA lors de la Nuit des longs couteaux."
+    },
+    {
+      "from": "1943",
+      "to": "1897",
+      "kind": "perso",
+      "why": "La SS prend en charge Dachau dès avril 1933, modèle du système des camps."
+    },
+    {
+      "from": "1943",
+      "to": "1902",
+      "kind": "perso",
+      "why": "La conférence de Wannsee est convoquée par Reinhard Heydrich, chef SS de l'Office central de sécurité du Reich."
+    },
+    {
+      "from": "1943",
+      "to": "1373",
+      "kind": "perso",
+      "why": "Auschwitz-Birkenau est un camp administré par la SS."
+    },
+    {
+      "from": "1943",
+      "to": "446",
+      "kind": "suite",
+      "why": "Le procès de Nuremberg déclare la SS organisation criminelle."
+    },
+    {
+      "from": "1946",
+      "to": "1753",
+      "kind": "lieu",
+      "why": "Le pont relie le palais des Doges aux nouvelles prisons, au-dessus du rio di Palazzo."
+    },
+    {
+      "from": "1689",
+      "to": "1951",
+      "kind": "perso",
+      "why": "Voltaire est transféré au Panthéon en 1791."
+    },
+    {
+      "from": "1687",
+      "to": "1951",
+      "kind": "perso",
+      "why": "Les funérailles de Victor Hugo en 1885 fixent la vocation de nécropole du Panthéon."
+    },
+    {
+      "from": "1014",
+      "to": "1951",
+      "kind": "perso",
+      "why": "Marie Curie entre au Panthéon en 1995, avec Pierre Curie."
+    },
+    {
+      "from": "1952",
+      "to": "287",
+      "kind": "suite",
+      "why": "Un an après la peste, le Grand incendie ravage Londres."
+    },
+    {
+      "from": "042",
+      "to": "1933",
+      "kind": "partie",
+      "why": "La prise de la Bastille est l'épisode qui symbolise le début de la Révolution française."
+    },
+    {
+      "from": "1934",
+      "to": "962",
+      "kind": "perso",
+      "why": "Napoléon III est fait prisonnier lors de la capitulation de Sedan."
+    },
+    {
+      "from": "1934",
+      "to": "1751",
+      "kind": "perso",
+      "why": "L'Opéra Garnier est voulu par Napoléon III."
+    },
+    {
+      "from": "1934",
+      "to": "1924",
+      "kind": "perso",
+      "why": "La France de Napoléon III entre en guerre aux côtés des Ottomans et des Britanniques."
+    },
+    {
+      "from": "1937",
+      "to": "909",
+      "kind": "perso",
+      "why": "Deux toiles de Cézanne peintes à Aix-en-Provence"
+    },
+    {
+      "from": "1938",
+      "to": "1326",
+      "kind": "sujet",
+      "why": "Le héros est un frère franciscain et le débat sur la pauvreté franciscaine est au cœur du roman"
+    },
+    {
+      "from": "1965",
+      "to": "1439",
+      "kind": "perso",
+      "why": "Dernier président de l'URSS, sa démission du 25 décembre 1991 accompagne la disparition de l'Union soviétique."
+    },
+    {
+      "from": "1965",
+      "to": "053",
+      "kind": "perso",
+      "why": "Sa décision de ne pas intervenir militairement laisse tomber les régimes d'Europe de l'Est en 1989."
+    },
+    {
+      "from": "1965",
+      "to": "152",
+      "kind": "perso",
+      "why": "La catastrophe survient sous sa direction, au début de la glasnost."
+    },
+    {
+      "from": "1965",
+      "to": "1169",
+      "kind": "perso",
+      "why": "Après le séisme, il accepte l'aide humanitaire internationale, une première pour l'URSS."
+    },
+    {
+      "from": "1966",
+      "to": "1070",
+      "kind": "creation",
+      "why": "Roman de Léon Tolstoï."
+    },
+    {
+      "from": "1966",
+      "to": "1706",
+      "kind": "creation",
+      "why": "Roman de Léon Tolstoï."
+    },
+    {
+      "from": "1942",
+      "to": "446",
+      "kind": "suite",
+      "why": "Le Tribunal militaire international de Nuremberg déclare la Gestapo organisation criminelle."
+    },
+    {
+      "from": "1959",
+      "to": "999",
+      "kind": "suite",
+      "why": "La terre concédée à Rollon devient le duché de Normandie dont hérite son descendant Guillaume le Conquérant."
+    },
+    {
+      "from": "1440",
+      "to": "1971",
+      "kind": "perso",
+      "why": "Le corps embaumé de Lénine est exposé dans le mausolée."
+    },
+    {
+      "from": "1971",
+      "to": "073",
+      "kind": "lieu",
+      "why": "Le mausolée est adossé aux murailles du Kremlin, sur la place Rouge."
+    },
+    {
+      "from": "1971",
+      "to": "859",
+      "kind": "lieu",
+      "why": "Le mausolée et la cathédrale Saint-Basile se font face sur la place Rouge."
+    },
+    {
+      "from": "1972",
+      "to": "984",
+      "kind": "lieu",
+      "why": "Les deux tours emblématiques de Dubaï."
+    },
+    {
+      "from": "1423",
+      "to": "1967",
+      "kind": "partie",
+      "why": "Koursk est une bataille du front de l'Est de la Seconde Guerre mondiale."
+    },
+    {
+      "from": "143",
+      "to": "1967",
+      "kind": "suite",
+      "why": "Après Stalingrad, les Allemands cherchent à reprendre l'initiative à Koursk (Universalis)."
+    },
+    {
+      "from": "1423",
+      "to": "1968",
+      "kind": "partie",
+      "why": "Crime de masse commis pendant la Seconde Guerre mondiale."
+    },
+    {
+      "from": "1441",
+      "to": "1968",
+      "kind": "perso",
+      "why": "Staline signe l'ordre d'exécution du 5 mars 1940 (CIA)."
+    },
+    {
+      "from": "1203",
+      "to": "1968",
+      "kind": "cause",
+      "why": "Le protocole secret du pacte ouvre l'invasion soviétique de la Pologne, qui fait les prisonniers exécutés en 1940."
+    },
+    {
+      "from": "1955",
+      "to": "798",
+      "kind": "perso",
+      "why": "Henri VIII se fait reconnaître chef suprême de l'Église d'Angleterre par l'Acte de Suprématie."
+    },
+    {
+      "from": "1955",
+      "to": "799",
+      "kind": "perso",
+      "why": "Henri VIII est le père d'Élisabeth Iʳᵉ, née comme lui au palais de Greenwich."
+    },
+    {
+      "from": "1008",
+      "to": "1956",
+      "kind": "creation",
+      "why": "Mozart compose Les Noces de Figaro, sa première collaboration avec Lorenzo Da Ponte."
+    },
+    {
+      "from": "1437",
+      "to": "1969",
+      "kind": "suite",
+      "why": "Vingt et un ans après l'écrasement du Printemps de Prague, la place Venceslas se remplit à nouveau et le régime communiste tombe."
+    },
+    {
+      "from": "1970",
+      "to": "1076",
+      "kind": "creation",
+      "why": "Kafka est l'auteur de La Métamorphose."
+    },
+    {
+      "from": "1983",
+      "to": "505",
+      "kind": "perso",
+      "why": "Tagore renonce à sa chevalerie britannique en protestation contre le massacre d'Amritsar."
+    },
+    {
+      "from": "1983",
+      "to": "051",
+      "kind": "perso",
+      "why": "Sa chanson « Jana Gana Mana » devient l'hymne national de l'Inde indépendante."
+    },
+    {
+      "from": "1983",
+      "to": "268",
+      "kind": "perso",
+      "why": "Sa chanson « Amar Shonar Bangla » devient l'hymne du Bangladesh né de la guerre de libération."
+    },
+    {
+      "from": "1845",
+      "to": "1982",
+      "kind": "suite",
+      "why": "Des premières nouilles connues aux nouilles instantanées : le même aliment rendu sec et prêt en quelques minutes."
+    },
+    {
+      "from": "1806",
+      "to": "1961",
+      "kind": "cause",
+      "why": "Le succès de Blanche-Neige pousse la MGM à lancer sa propre grande féerie musicale en couleur (OUP)."
+    },
+    {
+      "from": "1973",
+      "to": "1550",
+      "kind": "lieu",
+      "why": "Beyrouth, coupée par la ligne verte pendant la guerre civile, est aussi le lieu de l'explosion du port."
+    },
+    {
+      "from": "991",
+      "to": "1954",
+      "kind": "perso",
+      "why": "Auguste fait interdire le Forum à quiconque ne porte pas la toge."
+    },
+    {
+      "from": "1589",
+      "to": "1954",
+      "kind": "lieu",
+      "why": "Le Forum est le lieu où Auguste impose le port de la toge."
+    },
+    {
+      "from": "1456",
+      "to": "1987",
+      "kind": "partie",
+      "why": "Le massacre de Mỹ Lai est un épisode de la guerre du Viêt Nam."
+    },
+    {
+      "from": "1979",
+      "to": "465",
+      "kind": "perso",
+      "why": "L'attaque de Pearl Harbor est lancée sous son règne, avec son aval ; son rôle exact dans les décisions reste débattu."
+    },
+    {
+      "from": "1979",
+      "to": "050",
+      "kind": "perso",
+      "why": "Après Hiroshima et l'entrée en guerre de l'URSS, il appelle à la reddition à la radio le 15 août 1945."
+    },
+    {
+      "from": "1979",
+      "to": "1918",
+      "kind": "perso",
+      "why": "Après le bombardement de Nagasaki, il appelle le Japon à la reddition."
+    },
+    {
+      "from": "1193",
+      "to": "1980",
+      "kind": "suite",
+      "why": "La révolution de 1911 met fin à la dynastie Qing."
+    },
+    {
+      "from": "1546",
+      "to": "1980",
+      "kind": "perso",
+      "why": "Son abdication en février 1912 clôt la révolution et la dynastie Qing."
+    },
+    {
+      "from": "1990",
+      "to": "044",
+      "kind": "perso",
+      "why": "Joséphine est couronnée impératrice par Napoléon lors du sacre de Notre-Dame."
+    },
+    {
+      "from": "1990",
+      "to": "900",
+      "kind": "sujet",
+      "why": "Le tableau de David représente Napoléon posant la couronne sur la tête de Joséphine."
+    },
+    {
+      "from": "990",
+      "to": "1995",
+      "kind": "perso",
+      "why": "Alexandre le Grand affronte lui-même le nœud de Gordion."
+    },
+    {
+      "from": "017",
+      "to": "1995",
+      "kind": "partie",
+      "why": "L'épisode de Gordion a lieu pendant la campagne d'Asie Mineure, avant Issos."
+    },
+    {
+      "from": "1995",
+      "to": "1994",
+      "kind": "suite",
+      "why": "Parti de Gordion au printemps, Alexandre affronte Darius à Issos la même année."
+    },
+    {
+      "from": "990",
+      "to": "1996",
+      "kind": "perso",
+      "why": "Alexandre commande lui-même l'armée contre le roi Poros."
+    },
+    {
+      "from": "017",
+      "to": "1996",
+      "kind": "partie",
+      "why": "La bataille de l'Hydaspe est la dernière grande bataille de la campagne vers l'Inde."
+    },
+    {
+      "from": "057",
+      "to": "1999",
+      "kind": "creation",
+      "why": "Inscription rédigée au nom de Cyrus le Grand après sa prise de Babylone."
+    },
+    {
+      "from": "1174",
+      "to": "1999",
+      "kind": "suite",
+      "why": "Le cylindre relate la conquête qui met fin à l'Empire néo-babylonien."
+    },
+    {
+      "from": "2000",
+      "to": "059",
+      "kind": "lieu",
+      "why": "Hérodote est né à Halicarnasse, ville du Mausolée."
+    },
+    {
+      "from": "2000",
+      "to": "015",
+      "kind": "perso",
+      "why": "Hérodote est la source principale sur la bataille de Marathon."
+    },
+    {
+      "from": "2000",
+      "to": "568",
+      "kind": "perso",
+      "why": "Hérodote raconte la bataille des Thermopyles (livre VII)."
+    },
+    {
+      "from": "2000",
+      "to": "107",
+      "kind": "perso",
+      "why": "Hérodote raconte la bataille de Salamine."
+    },
+    {
+      "from": "990",
+      "to": "1997",
+      "kind": "perso",
+      "why": "Alexandre le Grand est le cavalier qui charge au centre de la mosaïque."
+    },
+    {
+      "from": "1994",
+      "to": "1997",
+      "kind": "sujet",
+      "why": "La mosaïque représente sans doute la bataille d'Issos ; Gaugamèles est aussi proposée."
+    },
+    {
+      "from": "019",
+      "to": "1997",
+      "kind": "lieu",
+      "why": "L'éruption du Vésuve ensevelit Pompéi et préserve la mosaïque de la maison du Faune."
+    },
+    {
+      "from": "990",
+      "to": "1998",
+      "kind": "perso",
+      "why": "Monnaie frappée au nom d'Alexandre le Grand dans tout son empire."
+    },
+    {
+      "from": "825",
+      "to": "1991",
+      "kind": "suite",
+      "why": "Un an après l'arrivée de Cabral au Brésil, le roi de Portugal envoie une flotte, où sert Vespucci, reconnaître cette côte."
+    },
+    {
+      "from": "033",
+      "to": "1991",
+      "kind": "suite",
+      "why": "Colomb croit avoir atteint l'Asie ; les lettres attribuées à Vespucci répandent ensuite l'idée d'un Nouveau Monde."
+    },
+    {
+      "from": "2003",
+      "to": "1397",
+      "kind": "lieu",
+      "why": "Retrouvé dans la grotte 17 (grotte-bibliothèque) des grottes de Mogao, près de Dunhuang"
+    },
+    {
+      "from": "990",
+      "to": "1994",
+      "kind": "perso",
+      "why": "Alexandre le Grand commande l'armée macédonienne à Issos."
+    },
+    {
+      "from": "017",
+      "to": "1994",
+      "kind": "partie",
+      "why": "Issos est la deuxième grande victoire de la campagne d'Alexandre contre l'Empire perse."
+    },
+    {
+      "from": "1842",
+      "to": "2001",
+      "kind": "creation",
+      "why": "Leptis Magna est fondée par des colons phéniciens."
+    },
+    {
+      "from": "2002",
+      "to": "1136",
+      "kind": "suite",
+      "why": "Dalton reprend le mot « atome » de l'atomisme antique pour sa théorie chimique."
+    },
+    {
+      "from": "286",
+      "to": "2005",
+      "kind": "lieu",
+      "why": "Edo, au début du XVIIIᵉ siècle : le sumo y est codifié vers 1700, le kendo y naît vers 1711-1716"
+    },
+    {
+      "from": "2021",
+      "to": "2006",
+      "kind": "lieu",
+      "why": "Marais de Kuk : canne à sucre et bananier font partie des premières cultures de la même agriculture née de façon indépendante en Nouvelle-Guinée"
+    },
+    {
+      "from": "067",
+      "to": "2017",
+      "kind": "perso",
+      "why": "Jayavarman VII fonde le monastère de Ta Prohm, consacré en 1186."
+    },
+    {
+      "from": "025",
+      "to": "2017",
+      "kind": "lieu",
+      "why": "Angkor Vat et Ta Prohm appartiennent au même ensemble monumental d'Angkor."
+    },
+    {
+      "from": "2017",
+      "to": "1189",
+      "kind": "partie",
+      "why": "Ta Prohm est un grand monastère de l'Empire khmer à son apogée."
+    },
+    {
+      "from": "013",
+      "to": "2018",
+      "kind": "sujet",
+      "why": "Le Temple de la Littérature est dédié à Confucius."
+    },
+    {
+      "from": "1986",
+      "to": "983",
+      "kind": "lieu",
+      "why": "Le pont et l'Opéra se font face sur le port de Sydney, dont ils sont les deux symboles."
+    },
+    {
+      "from": "462",
+      "to": "2007",
+      "kind": "lieu",
+      "why": "Le site néolithique de Jiahu porte la plus ancienne récolte de soja connue (graines encore sauvages)."
+    },
+    {
+      "from": "031",
+      "to": "2011",
+      "kind": "cause",
+      "why": "La chute de Constantinople pousse Raguse à renforcer ses remparts face à la menace ottomane."
+    },
+    {
+      "from": "584",
+      "to": "2019",
+      "kind": "partie",
+      "why": "Les shinobi d'Iga et de Kōka sont loués par les seigneurs de guerre pendant l'époque Sengoku"
+    },
+    {
+      "from": "2020",
+      "to": "2019",
+      "kind": "perso",
+      "why": "Oda Nobunaga soumet les ligues de shinobi et envahit la province d'Iga"
+    },
+    {
+      "from": "2020",
+      "to": "584",
+      "kind": "perso",
+      "why": "Nobunaga est l'acteur majeur de la fin de l'époque Sengoku"
+    },
+    {
+      "from": "2020",
+      "to": "324",
+      "kind": "perso",
+      "why": "Sen no Rikyū est le maître de thé de Nobunaga avant de servir Hideyoshi"
+    },
+    {
+      "from": "2020",
+      "to": "078",
+      "kind": "suite",
+      "why": "L'unification amorcée par Nobunaga, poursuivie par Hideyoshi, est achevée par son allié Tokugawa Ieyasu"
+    },
+    {
+      "from": "2021",
+      "to": "2028",
+      "kind": "sujet",
+      "why": "La canne domestiquée est la plante dont on tirera plus tard le sucre cristallisé"
+    },
+    {
+      "from": "2009",
+      "to": "358",
+      "kind": "lieu",
+      "why": "Même complexe gravettien de Pavlov / Dolní Věstonice (collines de Pavlov, Moravie), à environ 3 km"
+    },
+    {
+      "from": "1960",
+      "to": "2010",
+      "kind": "suite",
+      "why": "De la pirogue monoxyle au bateau à mât : étape suivante connue de la navigation (séquence technique, pas causalité directe)"
+    },
+    {
+      "from": "2023",
+      "to": "1828",
+      "kind": "lieu",
+      "why": "La cour d'Akbar joue au pachisi à Fatehpur Sikri, où une cour du palais aurait servi de plateau géant."
+    },
+    {
+      "from": "1005",
+      "to": "2023",
+      "kind": "perso",
+      "why": "Akbar, joueur passionné de pachisi, y fait jouer sa cour (Ashmolean)."
+    },
+    {
+      "from": "028",
+      "to": "2015",
+      "kind": "perso",
+      "why": "Au retour de son pèlerinage à La Mecque, Mansa Moussa fait bâtir la mosquée Djingareyber."
+    },
+    {
+      "from": "2015",
+      "to": "238",
+      "kind": "lieu",
+      "why": "Djingareyber et Sankoré sont deux des trois grandes mosquées de Tombouctou."
+    },
+    {
+      "from": "2015",
+      "to": "437",
+      "kind": "lieu",
+      "why": "La mosquée et les manuscrits témoignent du même foyer de prière et d'études de Tombouctou."
+    },
+    {
+      "from": "2016",
+      "to": "263",
+      "kind": "cause",
+      "why": "La Grande Pagode de l'Oie Sauvage est bâtie pour abriter les textes rapportés d'Inde par Xuanzang."
+    },
+    {
+      "from": "2016",
+      "to": "876",
+      "kind": "lieu",
+      "why": "Xuanzang étudie longuement au monastère de Nalanda pendant son pèlerinage."
+    },
+    {
+      "from": "2016",
+      "to": "1633",
+      "kind": "sujet",
+      "why": "La Pérégrination vers l'Ouest romance, des siècles plus tard, le pèlerinage de Xuanzang."
+    },
+    {
+      "from": "800",
+      "to": "2030",
+      "kind": "perso",
+      "why": "Louis XIV autorise la construction du canal par l'édit royal d'octobre 1666."
+    },
+    {
+      "from": "1005",
+      "to": "2013",
+      "kind": "perso",
+      "why": "L'Ain-i-Akbari, chronique du règne d'Akbar, donne la première description écrite de ces châles."
+    },
+    {
+      "from": "2014",
+      "to": "1714",
+      "kind": "lieu",
+      "why": "La Koutoubia almohade s'élève à côté de la forteresse de pierre qui fonde la ville almoravide."
+    },
+    {
+      "from": "2027",
+      "to": "1862",
+      "kind": "lieu",
+      "why": "Les plus anciennes baguettes connues et les os oraculaires viennent tous deux de Yinxu, dernière capitale des Shang."
+    },
+    {
+      "from": "062",
+      "to": "2027",
+      "kind": "partie",
+      "why": "Les plus anciennes baguettes connues, en bronze, viennent d'une tombe shang de Yinxu."
+    },
+    {
+      "from": "2021",
+      "to": "2028",
+      "kind": "suite",
+      "why": "Longtemps après la domestication de la canne, on apprend en Inde à cristalliser son jus."
+    },
+    {
+      "from": "1023",
+      "to": "2026",
+      "kind": "cause",
+      "why": "La poudre, connue depuis les Tang, sert de charge aux pétards et feux d'artifice des Song."
+    },
+    {
+      "from": "2026",
+      "to": "313",
+      "kind": "lieu",
+      "why": "Kaifeng, capitale des Song du Nord sous Huizong : la ville du rouleau et du spectacle de 1110."
+    },
+    {
+      "from": "2032",
+      "to": "723",
+      "kind": "lieu",
+      "why": "mêmes tombes du Cimetière royal d'Ur, fouillées par Woolley, même époque"
+    },
+    {
+      "from": "1854",
+      "to": "2032",
+      "kind": "lieu",
+      "why": "même cité d'Ur, fouillée par Woolley"
+    },
+    {
+      "from": "1883",
+      "to": "2051",
+      "kind": "perso",
+      "why": "François Ier fait reconstruire le château de Fontainebleau à partir de 1528."
+    },
+    {
+      "from": "1683",
+      "to": "2051",
+      "kind": "perso",
+      "why": "Napoléon abdique à Fontainebleau en avril 1814 et fait ses adieux à sa Garde dans la cour du château."
+    },
+    {
+      "from": "2051",
+      "to": "1871",
+      "kind": "lieu",
+      "why": "Philippe le Bel naît au château de Fontainebleau."
+    },
+    {
+      "from": "2051",
+      "to": "2056",
+      "kind": "lieu",
+      "why": "L'édit de révocation est signé à Fontainebleau."
+    },
+    {
+      "from": "2052",
+      "to": "1681",
+      "kind": "lieu",
+      "why": "La Sorbonne est occupée par les étudiants en mai 1968."
+    },
+    {
+      "from": "2052",
+      "to": "254",
+      "kind": "lieu",
+      "why": "Le congrès qui vote la rénovation des Jeux olympiques se réunit à la Sorbonne."
+    },
+    {
+      "from": "1016",
+      "to": "2037",
+      "kind": "creation",
+      "why": "Van Gogh se peint à Arles, l'oreille bandée, peu après sa crise."
+    },
+    {
+      "from": "1757",
+      "to": "2037",
+      "kind": "lieu",
+      "why": "La Chambre et cet autoportrait sont peints à Arles, à quelques mois d'écart."
+    },
+    {
+      "from": "2037",
+      "to": "885",
+      "kind": "suite",
+      "why": "Après de nouvelles crises, Van Gogh se fait interner à Saint-Rémy, où il peint La Nuit étoilée."
+    },
+    {
+      "from": "2039",
+      "to": "2040",
+      "kind": "suite",
+      "why": "Après l'école laïque des lois Ferry, la loi de 1905 sépare les Églises et l'État."
+    },
+    {
+      "from": "1211",
+      "to": "2040",
+      "kind": "suite",
+      "why": "La loi de séparation de 1905 met fin au régime du Concordat de 1801."
+    },
+    {
+      "from": "1204",
+      "to": "2033",
+      "kind": "suite",
+      "why": "Les vainqueurs réunis à Potsdam organisent l'occupation de l'Allemagne et de Berlin, cadre dans lequel naît le blocus."
+    },
+    {
+      "from": "449",
+      "to": "2033",
+      "kind": "suite",
+      "why": "Le relèvement économique de l'Ouest et la réforme monétaire qui l'accompagne poussent l'URSS à bloquer Berlin-Ouest."
+    },
+    {
+      "from": "2033",
+      "to": "1733",
+      "kind": "lieu",
+      "why": "Même ville divisée : Berlin-Ouest, encerclée en 1948 puis emmurée en 1961."
+    },
+    {
+      "from": "1733",
+      "to": "2034",
+      "kind": "partie",
+      "why": "Checkpoint Charlie est l'un des points de passage du dispositif du mur, ouvert juste après sa construction."
+    },
+    {
+      "from": "2034",
+      "to": "053",
+      "kind": "suite",
+      "why": "Après la chute du mur, le poste allié est démonté le 22 juin 1990."
+    },
+    {
+      "from": "2034",
+      "to": "2033",
+      "kind": "lieu",
+      "why": "Berlin divisée entre secteurs occidentaux et soviétique, théâtre des deux crises."
+    },
+    {
+      "from": "075",
+      "to": "2056",
+      "kind": "suite",
+      "why": "L'édit de Fontainebleau révoque l'édit de Nantes et met fin à la tolérance accordée aux protestants."
+    },
+    {
+      "from": "800",
+      "to": "2056",
+      "kind": "perso",
+      "why": "Louis XIV signe à Fontainebleau l'édit qui révoque l'édit de Nantes."
+    },
+    {
+      "from": "2041",
+      "to": "2042",
+      "kind": "lieu",
+      "why": "Lois défendues et adoptées dans le même hémicycle de l'Assemblée nationale (Palais Bourbon)"
+    },
+    {
+      "from": "2043",
+      "to": "1556",
+      "kind": "creation",
+      "why": "Édith Piaf écrit les paroles de La Vie en rose et la crée"
+    },
+    {
+      "from": "2059",
+      "to": "952",
+      "kind": "suite",
+      "why": "Deux temps de la même guerre d'indépendance écossaise, autour de Stirling"
+    },
+    {
+      "from": "2060",
+      "to": "1326",
+      "kind": "creation",
+      "why": "François d'Assise et ses premiers compagnons forment l'ordre des Frères mineurs"
+    },
+    {
+      "from": "2061",
+      "to": "1689",
+      "kind": "perso",
+      "why": "Voltaire séjourne trois ans à la cour de Frédéric II, à Potsdam."
+    },
+    {
+      "from": "2062",
+      "to": "1694",
+      "kind": "lieu",
+      "why": "Caligula et son neveu Néron sont tous deux nés à Antium."
+    },
+    {
+      "from": "1885",
+      "to": "2048",
+      "kind": "perso",
+      "why": "Richelieu soutient Théophraste Renaudot et fait de la Gazette l'organe de l'information politique du royaume."
+    },
+    {
+      "from": "2071",
+      "to": "1917",
+      "kind": "suite",
+      "why": "Mir précède l'ISS, dont le segment russe hérite de son savoir-faire"
+    },
+    {
+      "from": "2071",
+      "to": "052",
+      "kind": "lieu",
+      "why": "Lancés depuis le même cosmodrome de Baïkonour"
+    },
+    {
+      "from": "2071",
+      "to": "237",
+      "kind": "lieu",
+      "why": "Lancés depuis le même cosmodrome de Baïkonour"
+    },
+    {
+      "from": "2079",
+      "to": "095",
+      "kind": "perso",
+      "why": "Figure de proue de la révolution, Khomeini rentre d'exil à Téhéran en février 1979 et en prend la tête."
+    },
+    {
+      "from": "2079",
+      "to": "1923",
+      "kind": "perso",
+      "why": "Guide suprême, Khomeini dirige l'Iran pendant toute la guerre contre l'Irak, jusqu'au cessez-le-feu de 1988."
+    },
+    {
+      "from": "2080",
+      "to": "1923",
+      "kind": "perso",
+      "why": "Saddam Hussein lance l'attaque contre l'Iran en septembre 1980."
+    },
+    {
+      "from": "2080",
+      "to": "1474",
+      "kind": "perso",
+      "why": "L'invasion du Koweït ordonnée par Saddam Hussein en août 1990 provoque la guerre du Golfe."
+    },
+    {
+      "from": "2080",
+      "to": "1669",
+      "kind": "perso",
+      "why": "L'invasion menée par les États-Unis en 2003 renverse le régime de Saddam Hussein."
+    },
+    {
+      "from": "1016",
+      "to": "2035",
+      "kind": "creation",
+      "why": "Van Gogh peint Les Mangeurs de pommes de terre à Nuenen."
+    },
+    {
+      "from": "1016",
+      "to": "2036",
+      "kind": "creation",
+      "why": "Van Gogh peint la terrasse d'un café de la place du Forum à Arles."
+    },
+    {
+      "from": "2036",
+      "to": "1757",
+      "kind": "lieu",
+      "why": "Toutes deux peintes à Arles à quelques semaines d'intervalle."
+    },
+    {
+      "from": "2069",
+      "to": "1573",
+      "kind": "perso",
+      "why": "Tito dirige la Yougoslavie socialiste fédérale de 1945 à sa mort."
+    },
+    {
+      "from": "2070",
+      "to": "073",
+      "kind": "lieu",
+      "why": "La place Rouge longe les murailles du Kremlin."
+    },
+    {
+      "from": "2070",
+      "to": "859",
+      "kind": "lieu",
+      "why": "La cathédrale Saint-Basile ferme la place Rouge au sud."
+    },
+    {
+      "from": "2070",
+      "to": "1971",
+      "kind": "lieu",
+      "why": "Le mausolée de Lénine se dresse sur la place Rouge."
+    },
+    {
+      "from": "073",
+      "to": "2075",
+      "kind": "lieu",
+      "why": "La cloche est coulée et exposée dans l'enceinte du Kremlin de Moscou."
+    },
+    {
+      "from": "1552",
+      "to": "2076",
+      "kind": "suite",
+      "why": "Après la bombe A du projet Manhattan, la course aux armements aboutit à la bombe H soviétique la plus puissante jamais testée."
+    },
+    {
+      "from": "019",
+      "to": "2057",
+      "kind": "cause",
+      "why": "L'éruption du Vésuve ensevelit Herculanum sous des coulées brûlantes qui carbonisent et conservent bois, meubles et rouleaux."
+    },
+    {
+      "from": "799",
+      "to": "2058",
+      "kind": "perso",
+      "why": "Élisabeth Iʳᵉ retient Marie Stuart captive près de dix-neuf ans, puis signe son arrêt de mort."
+    },
+    {
+      "from": "1622",
+      "to": "2058",
+      "kind": "perso",
+      "why": "Catherine de Médicis est la belle-mère de Marie Stuart, épouse de son fils François II."
+    },
+    {
+      "from": "1423",
+      "to": "2067",
+      "kind": "partie",
+      "why": "Schindler protège ses ouvriers juifs pendant l'occupation allemande de la Pologne, au cœur de la Seconde Guerre mondiale."
+    },
+    {
+      "from": "2067",
+      "to": "1373",
+      "kind": "perso",
+      "why": "À l'automne 1944, les ouvrières de Schindler, détournées vers Auschwitz-Birkenau, y restent environ trois semaines avant de rejoindre son usine de Moravie, sans doute grâce à son intervention."
+    },
+    {
+      "from": "1955",
+      "to": "2053",
+      "kind": "perso",
+      "why": "Henri VIII fait exécuter sa seconde épouse, Anne Boleyn."
+    },
+    {
+      "from": "2053",
+      "to": "799",
+      "kind": "perso",
+      "why": "Anne Boleyn est la mère d'Élisabeth Iʳᵉ."
+    },
+    {
+      "from": "2053",
+      "to": "853",
+      "kind": "lieu",
+      "why": "Anne Boleyn est emprisonnée, jugée et décapitée à la Tour de Londres."
+    },
+    {
+      "from": "2053",
+      "to": "798",
+      "kind": "perso",
+      "why": "Le mariage d'Henri VIII avec Anne Boleyn est au cœur de la rupture avec Rome, parmi d'autres motifs dynastiques et politiques."
+    },
+    {
+      "from": "2054",
+      "to": "1056",
+      "kind": "lieu",
+      "why": "Les pèlerins des Contes de Canterbury se rendent au sanctuaire de Thomas Becket."
+    },
+    {
+      "from": "961",
+      "to": "2074",
+      "kind": "suite",
+      "why": "Après Borodino, Koutouzov abandonne Moscou ; la Grande Armée y entre une semaine plus tard et la ville brûle."
+    },
+    {
+      "from": "2074",
+      "to": "1543",
+      "kind": "suite",
+      "why": "Sans abri ni paix, Napoléon quitte Moscou un mois après l'incendie ; la retraite aboutit au passage de la Bérézina."
+    },
+    {
+      "from": "1070",
+      "to": "2074",
+      "kind": "sujet",
+      "why": "Guerre et Paix décrit l'incendie de Moscou et la thèse de Tolstoï sur ses causes."
+    },
+    {
+      "from": "2074",
+      "to": "2073",
+      "kind": "lieu",
+      "why": "La maison natale présumée de Pouchkine, en bois, a brûlé dans l'incendie de 1812."
+    },
+    {
+      "from": "2073",
+      "to": "1409",
+      "kind": "lieu",
+      "why": "Pouchkine étudie au lycée impérial de Tsarskoïe Selo, dans une aile du palais Catherine ; la ville porte aujourd'hui son nom."
+    },
+    {
+      "from": "2063",
+      "to": "174",
+      "kind": "lieu",
+      "why": "Elle vit à la cour de Versailles à partir de 1745 et y meurt en 1764 (Château de Versailles)."
+    },
+    {
+      "from": "2063",
+      "to": "420",
+      "kind": "perso",
+      "why": "Elle soutient la publication des premiers volumes de l'Encyclopédie (Château de Versailles, EBSCO)."
+    },
+    {
+      "from": "2063",
+      "to": "1689",
+      "kind": "perso",
+      "why": "Amie et protectrice de Voltaire, nommé historiographe du roi en 1745 (EBSCO)."
+    },
+    {
+      "from": "1183",
+      "to": "2077",
+      "kind": "partie",
+      "why": "Karakorum est la capitale de l'Empire mongol."
+    },
+    {
+      "from": "119",
+      "to": "2077",
+      "kind": "suite",
+      "why": "L'empire fondé par Gengis Khan se dote d'une capitale à Karakorum, là où il avait établi son camp."
+    },
+    {
+      "from": "1359",
+      "to": "2077",
+      "kind": "perso",
+      "why": "Kubilai Khan déplace le pouvoir de Karakorum vers la Chine."
+    },
+    {
+      "from": "095",
+      "to": "2078",
+      "kind": "cause",
+      "why": "La prise d'otages survient dans le prolongement de la révolution iranienne, avec le soutien du gouvernement de Khomeini."
+    },
+    {
+      "from": "1205",
+      "to": "2078",
+      "kind": "lieu",
+      "why": "Même ville, Téhéran."
+    },
+    {
+      "from": "2081",
+      "to": "473",
+      "kind": "cause",
+      "why": "La victoire de Hattin ouvre à Saladin la route de Jérusalem, reprise trois mois plus tard."
+    },
+    {
+      "from": "998",
+      "to": "2081",
+      "kind": "perso",
+      "why": "Saladin commande l'armée victorieuse à Hattin."
+    },
+    {
+      "from": "1863",
+      "to": "2081",
+      "kind": "partie",
+      "why": "Hattin est la défaite qui fait perdre au royaume de Jérusalem presque toutes ses villes."
+    },
+    {
+      "from": "1994",
+      "to": "2082",
+      "kind": "suite",
+      "why": "Deux ans après Issos, Alexandre bat de nouveau Darius III à Gaugamèles."
+    },
+    {
+      "from": "990",
+      "to": "2082",
+      "kind": "perso",
+      "why": "Alexandre le Grand commande l'armée macédonienne à Gaugamèles."
+    },
+    {
+      "from": "017",
+      "to": "2082",
+      "kind": "partie",
+      "why": "Gaugamèles est la victoire décisive de la campagne d'Alexandre contre l'Empire perse."
+    },
+    {
+      "from": "2105",
+      "to": "1540",
+      "kind": "perso",
+      "why": "Pancho Villa est l'un des principaux chefs de la Révolution mexicaine (Division du Nord)."
+    },
+    {
+      "from": "2106",
+      "to": "1540",
+      "kind": "perso",
+      "why": "Emiliano Zapata est l'un des principaux chefs de la Révolution mexicaine (Plan d'Ayala, armée paysanne du Sud)."
+    },
+    {
+      "from": "567",
+      "to": "2092",
+      "kind": "partie",
+      "why": "Zama est la bataille décisive de la deuxième guerre punique."
+    },
+    {
+      "from": "995",
+      "to": "2092",
+      "kind": "perso",
+      "why": "Hannibal commande l'armée carthaginoise vaincue à Zama."
+    },
+    {
+      "from": "713",
+      "to": "2090",
+      "kind": "cause",
+      "why": "La Conférence de Berlin reconnaît l'État indépendant du Congo et en laisse la souveraineté à Léopold II."
+    },
+    {
+      "from": "2086",
+      "to": "2085",
+      "kind": "perso",
+      "why": "Kadhafi envoie plusieurs milliers de soldats soutenir Amin en 1978-1979, puis l'accueille en exil en Libye."
+    },
+    {
+      "from": "2086",
+      "to": "1542",
+      "kind": "perso",
+      "why": "Kadhafi est renversé puis tué en 2011, pendant la guerre civile libyenne née du Printemps arabe."
+    },
+    {
+      "from": "2098",
+      "to": "051",
+      "kind": "perso",
+      "why": "Nehru devient le premier Premier ministre de l'Inde indépendante."
+    },
+    {
+      "from": "2098",
+      "to": "145",
+      "kind": "perso",
+      "why": "Nehru est l'un des dirigeants réunis à Bandung."
+    },
+    {
+      "from": "2098",
+      "to": "1720",
+      "kind": "perso",
+      "why": "Indira Gandhi est sa fille ; elle dirige à son tour le gouvernement indien."
+    },
+    {
+      "from": "2094",
+      "to": "972",
+      "kind": "perso",
+      "why": "Kim Il-sung lance l'invasion du Sud qui ouvre la guerre de Corée."
+    },
+    {
+      "from": "2102",
+      "to": "1580",
+      "kind": "perso",
+      "why": "Deux toiles peintes par Gauguin à Tahiti."
+    },
+    {
+      "from": "2003",
+      "to": "2095",
+      "kind": "suite",
+      "why": "Les caractères mobiles prolongent l'impression par planches gravées dont le Sutra du Diamant est le plus ancien livre daté."
+    },
+    {
+      "from": "2095",
+      "to": "681",
+      "kind": "suite",
+      "why": "Après l'argile cuite de Bi Sheng, la Corée imprime le Jikji en caractères de métal."
+    },
+    {
+      "from": "2095",
+      "to": "1468",
+      "kind": "partie",
+      "why": "Les caractères mobiles de Bi Sheng apparaissent sous les Song."
+    },
+    {
+      "from": "278",
+      "to": "2095",
+      "kind": "perso",
+      "why": "Shen Kuo, dans le même ouvrage, est le seul à décrire le procédé de Bi Sheng."
+    },
+    {
+      "from": "2096",
+      "to": "620",
+      "kind": "cause",
+      "why": "Perry revient l'année suivante chercher la réponse du shogunat et obtient le traité de Kanagawa."
+    },
+    {
+      "from": "276",
+      "to": "2096",
+      "kind": "suite",
+      "why": "Les navires noirs viennent forcer la politique de fermeture du Japon."
+    },
+    {
+      "from": "1574",
+      "to": "2099",
+      "kind": "lieu",
+      "why": "Darjeeling, station d'altitude du Raj britannique, desservie par cette ligne construite sous le Raj"
+    },
+    {
+      "from": "1613",
+      "to": "2100",
+      "kind": "lieu",
+      "why": "Le 26 août 1988, Aung San Suu Kyi prononce son premier grand discours public devant la pagode Shwedagon, à Rangoun"
+    },
+    {
+      "from": "1599",
+      "to": "2119",
+      "kind": "lieu",
+      "why": "Le Pont-Neuf débouche face au Louvre ; Henri IV y refuse les maisons pour garder la vue sur le palais."
+    },
+    {
+      "from": "1519",
+      "to": "2119",
+      "kind": "perso",
+      "why": "Henri IV achève et inaugure le Pont-Neuf, dont sa statue équestre occupe le terre-plein."
+    },
+    {
+      "from": "800",
+      "to": "2120",
+      "kind": "perso",
+      "why": "Vauban est l'ingénieur des places fortes de Louis XIV, qui le fait maréchal de France en 1703."
+    },
+    {
+      "from": "2110",
+      "to": "964",
+      "kind": "perso",
+      "why": "Sitting Bull est le chef spirituel du camp lakota-cheyenne vainqueur à Little Bighorn, sans y combattre."
+    },
+    {
+      "from": "2110",
+      "to": "477",
+      "kind": "suite",
+      "why": "Deux semaines après sa mort, le massacre de Wounded Knee frappe d'autres Lakotas."
+    },
+    {
+      "from": "1187",
+      "to": "2108",
+      "kind": "partie",
+      "why": "Copán est l'une des grandes cités-États de la civilisation maya."
+    },
+    {
+      "from": "030",
+      "to": "2108",
+      "kind": "lieu",
+      "why": "Copán est l'une des cités classiques dont le déclin s'inscrit dans l'effondrement maya."
+    },
+    {
+      "from": "1423",
+      "to": "2065",
+      "kind": "partie",
+      "why": "L'invasion de la Pologne ouvre la Seconde Guerre mondiale en Europe."
+    },
+    {
+      "from": "1203",
+      "to": "2065",
+      "kind": "cause",
+      "why": "Signé une semaine plus tôt, le pacte germano-soviétique et son protocole secret de partage rendent possible l'invasion allemande puis soviétique."
+    },
+    {
+      "from": "2065",
+      "to": "1968",
+      "kind": "suite",
+      "why": "Les officiers polonais tués à Katyn ont été capturés lors de l'invasion soviétique de septembre 1939."
+    },
+    {
+      "from": "1423",
+      "to": "2066",
+      "kind": "partie",
+      "why": "L'attentat contre Hitler à la Wolfsschanze est un épisode de la Seconde Guerre mondiale."
+    },
+    {
+      "from": "2115",
+      "to": "1811",
+      "kind": "lieu",
+      "why": "La première cérémonie des Oscars se tient à Hollywood, quartier que le panneau domine."
+    },
+    {
+      "from": "803",
+      "to": "2117",
+      "kind": "lieu",
+      "why": "Québec, fondée par Champlain en 1608, est la ville dont la bataille de 1759 décide le sort."
+    },
+    {
+      "from": "2118",
+      "to": "1506",
+      "kind": "perso",
+      "why": "Richard III meurt à Bosworth, bataille majeure de la guerre des Deux-Roses qui porte les Tudor au trône."
+    },
+    {
+      "from": "2123",
+      "to": "164",
+      "kind": "perso",
+      "why": "Après la mort de César, Cicéron attaque Antoine dans les Philippiques, ce qui lui vaut d'être proscrit et tué."
+    },
+    {
+      "from": "2123",
+      "to": "1171",
+      "kind": "perso",
+      "why": "Figure majeure de la fin de la République romaine, consul en 63 av. J.-C."
+    },
+    {
+      "from": "1621",
+      "to": "2124",
+      "kind": "perso",
+      "why": "Charles Quint réunit à Valladolid les juristes et théologiens de la junte."
+    },
+    {
+      "from": "2129",
+      "to": "1995",
+      "kind": "lieu",
+      "why": "Gordion, capitale d'où règne Midas, est le lieu du Nœud gordien."
+    },
+    {
+      "from": "2130",
+      "to": "009",
+      "kind": "sujet",
+      "why": "L'inscription trilingue de Behistun a servi de clé au déchiffrement de l'écriture cunéiforme."
+    },
+    {
+      "from": "2130",
+      "to": "569",
+      "kind": "partie",
+      "why": "Darius Iᵉʳ y raconte sa prise du pouvoir et le rétablissement de l'Empire achéménide."
+    },
+    {
+      "from": "974",
+      "to": "2103",
+      "kind": "suite",
+      "why": "Après la chute de Saïgon, les départs par la mer commencent, puis deviennent massifs en 1978-1979."
+    },
+    {
+      "from": "1635",
+      "to": "2104",
+      "kind": "partie",
+      "why": "Le temple du Bouddha d'émeraude est la chapelle royale, dans l'enceinte du Grand Palais."
+    },
+    {
+      "from": "2121",
+      "to": "822",
+      "kind": "lieu",
+      "why": "Hamlet compte parmi les premières pièces jouées au Globe."
+    },
+    {
+      "from": "1003",
+      "to": "2121",
+      "kind": "perso",
+      "why": "Shakespeare est l'un des associés de la troupe qui fait construire le Globe et y joue ses pièces."
+    },
+    {
+      "from": "1621",
+      "to": "2122",
+      "kind": "suite",
+      "why": "Charles Quint abdique et laisse à son fils Philippe II l'Espagne, l'Italie espagnole et les Pays-Bas."
+    },
+    {
+      "from": "2122",
+      "to": "801",
+      "kind": "perso",
+      "why": "Philippe II lance l'Invincible Armada contre l'Angleterre."
+    },
+    {
+      "from": "2122",
+      "to": "074",
+      "kind": "perso",
+      "why": "Philippe II est le principal financeur de la flotte de la Sainte-Ligue victorieuse à Lépante."
+    },
+    {
+      "from": "2122",
+      "to": "799",
+      "kind": "perso",
+      "why": "Rival d'Élisabeth Iʳᵉ, contre qui il envoie l'Armada."
+    },
+    {
+      "from": "2122",
+      "to": "1194",
+      "kind": "perso",
+      "why": "Souverain de l'Empire espagnol, qu'il gouverne à son apogée territoriale."
+    },
+    {
+      "from": "2128",
+      "to": "131",
+      "kind": "lieu",
+      "why": "La cloche était suspendue à la State House (Independence Hall), où la Constitution est signée"
+    },
+    {
+      "from": "2128",
+      "to": "041",
+      "kind": "lieu",
+      "why": "Même bâtiment, Independence Hall à Philadelphie ; sonnerie de 1776 non prouvée, donc pas de lien cause"
+    },
+    {
+      "from": "282",
+      "to": "2131",
+      "kind": "perso",
+      "why": "Matteo Ricci est un jésuite de la Compagnie de Jésus."
+    },
+    {
+      "from": "1192",
+      "to": "2131",
+      "kind": "perso",
+      "why": "Ricci vit et meurt à Pékin, capitale de la Chine des Ming."
+    },
+    {
+      "from": "1386",
+      "to": "2131",
+      "kind": "perso",
+      "why": "Ricci traduit en chinois une partie des Éléments d'Euclide avec le lettré Xu Guangqi."
+    },
+    {
+      "from": "1865",
+      "to": "2125",
+      "kind": "lieu",
+      "why": "Les geiko de Gion perpétuent leur art dans l'ancienne capitale impériale"
+    },
+    {
+      "from": "187",
+      "to": "2126",
+      "kind": "suite",
+      "why": "Le zéro-nombre de Brahmagupta et les chiffres écrits de position relèvent du même essor mathématique indien"
+    },
+    {
+      "from": "2126",
+      "to": "525",
+      "kind": "suite",
+      "why": "Al-Khwârizmî écrit aussi un traité de calcul avec les chiffres indiens, dont le titre latin donne « algorithme »"
     }
   ]
 }
