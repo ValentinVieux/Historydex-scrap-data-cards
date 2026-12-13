@@ -53,7 +53,7 @@ Ce qui **n'est pas** dans git, et comment le récupérer :
 ## 3. État du catalogue au 13/12/2026
 
 - **2 131 cartes**, toutes `approved` (dexNum 001 à 2132).
-- **En base : 2 031 cartes** (jusqu'au dexNum 2032). Le lot **2033-2132** (100 cartes) est approuvé et traduit dans les 26 langues, **pas encore publié** : c'est le stock des deux prochaines publications hebdo (50 + 50).
+- **En base : 2 131 cartes**, tout le catalogue. Le lot **2033-2132** (100 cartes, 26 langues) a été publié d'un coup le 13/12 (décision Valentin) : **il n'y a plus de stock** pour la publication hebdo.
 - Séries et liens du lot 2033-2132 : déjà dans `catalog/links.json`.
 - Audit honnêteté : fait sur tout le catalogue (`data/_audit/_progress.json`).
 - 17 cadrages d'image du lot 2033-2132 étaient en confiance `low` avant l'approbation ; ils ont été approuvés tels quels.
@@ -65,9 +65,8 @@ Ce qui **n'est pas** dans git, et comment le récupérer :
 
 ## 5. Prochaines étapes
 
-1. Lundi : la publication hebdo pousse 50 cartes du lot 2033-2132 (`push:db -- --next 50`). Vérifier le journal.
-2. Avant le stock épuisé (2 semaines), produire un nouveau lot : `/generate-cards-batch` (curation → recherche → normalisation → images → audit), puis relecture dans `npm run review-images`, approbation, `/translate-cards-mt`, et retour au point 1.
-3. Garder au moins 50 cartes approuvées et traduites d'avance, sinon la publication hebdo échoue.
-4. `npm run backup:data` en début de session et avant toute écriture de masse : `data/` n'existe nulle part ailleurs que dans ces archives.
+1. **Priorité : reconstituer un stock.** Tant qu'aucune carte approuvée n'attend, la publication hebdo n'a rien à pousser. Produire un nouveau lot : `/generate-cards-batch` (curation → recherche → normalisation → images → audit), puis relecture dans `npm run review-images`, approbation, `/translate-cards-mt`. La publication du lundi pousse ensuite 50 cartes par semaine (`push:db -- --next 50`) ; vérifier son journal.
+2. Garder au moins 50 cartes approuvées et traduites d'avance, sinon la publication hebdo échoue.
+3. `npm run backup:data` en début de session et avant toute écriture de masse : `data/` n'existe nulle part ailleurs que dans ces archives.
 
 Règles de travail détaillées : `CLAUDE.md` (racine) et `.claude/rules/`.
