@@ -109,11 +109,19 @@ export const WHEN_LEAD_INS: Record<string, Record<TemporalTag, string>> = {
   vi: { ponctuelle: "Vào năm nào", periodique: "Vào thời kỳ nào" },
   // Chinois : interrogatif après le sujet (« 这座纪念碑是什么时候建造的？ »).
   "zh-Hans": { ponctuelle: "什么时候", periodique: "哪个时期" },
+  // Vague 2026-12 (miroir de l'app).
+  "zh-Hant": { ponctuelle: "什麼時候", periodique: "哪個時期" },
+  th: { ponctuelle: "ในปีใด", periodique: "ในช่วงเวลาใด" },
+  hi: { ponctuelle: "कब", periodique: "किस काल में" },
+  ms: { ponctuelle: "Bilakah", periodique: "Pada zaman apakah" },
+  ca: { ponctuelle: "Quan", periodique: "En quin període" },
+  sk: { ponctuelle: "Kedy", periodique: "V akom období" },
+  hr: { ponctuelle: "Kada", periodique: "U kojem razdoblju" },
 };
 
 // Miroir de app/historydex/lib/i18n/translationQuality.ts (LEAD_IN_INSIDE / NO_WORD_SPACING).
-const LEAD_IN_INSIDE = new Set(["tr", "ja", "ko", "zh-Hans", "hu"]);
-const NO_WORD_SPACING = new Set(["ja", "zh-Hans"]);
+const LEAD_IN_INSIDE = new Set(["tr", "ja", "ko", "zh-Hans", "hu", "zh-Hant", "hi"]);
+const NO_WORD_SPACING = new Set(["ja", "zh-Hans", "zh-Hant", "th"]);
 
 // Diacritiques facultatifs retirés avant la comparaison du lead-in (arabe : tashkīl
 // U+064B–U+065F + alef suscrit U+0670 ; hébreu : points/cantillation U+0591–U+05C7).
