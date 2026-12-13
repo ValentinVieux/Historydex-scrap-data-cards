@@ -229,8 +229,16 @@ export async function computeDiff(opts: { maxDex?: number; forceTranslations?: b
     return Number.isFinite(n) ? n <= maxDexNum : true;
   });
 
-  // b) DB : fetch toutes les cartes existantes avec leurs métadonnées + traductions.
-  const dbResult = await db.query({ cards: { image: {}, thumb: {}, translations: {} } });
+  // b) DB : cartes (champs projetés) puis traductions paginées, en deux temps.
+  // Une seule requête cartes+traductions (~53k lignes) dépasse le délai serveur (429 timeout,
+  // publications des 30/11 et 13/12/2026) même avec projection.
+  const dbResult = await db.query({
+    cards: {
+      $: { fields: ["dexNum", "contentVersion", "imageHash", "blurhash"] },
+      image: { $: { fields: ["id"] } },
+      thumb: { $: { fields: ["id"] } },
+    },
+  });
   const dbCardsRaw = (dbResult.cards ?? []) as Array<{
     id: string;
     dexNum?: string;
@@ -239,13 +247,14 @@ export async function computeDiff(opts: { maxDex?: number; forceTranslations?: b
     blurhash?: string | null;
     image?: { id: string } | null;
     thumb?: { id: string } | null;
-    translations?: Array<{ locale?: string; sourceContentVersion?: number | null }> | null;
   }>;
   const dbByDex = new Map<string, DbCardSnapshot>();
   // dexNum → (locale → sourceContentVersion de la ligne en DB), pour le delta trad.
   const dbTransByDex = new Map<string, Map<string, number | null>>();
+  const dexById = new Map<string, string>();
   for (const c of dbCardsRaw) {
     if (!c.dexNum) continue;
+    dexById.set(c.id, c.dexNum);
     dbByDex.set(c.dexNum, {
       id: c.id,
       dexNum: c.dexNum,
@@ -255,11 +264,27 @@ export async function computeDiff(opts: { maxDex?: number; forceTranslations?: b
       hasThumb: !!c.thumb?.id,
       hasBlurhash: !!c.blurhash,
     });
-    const tmap = new Map<string, number | null>();
-    for (const t of c.translations ?? []) {
-      if (t.locale) tmap.set(t.locale, t.sourceContentVersion ?? null);
+    dbTransByDex.set(c.dexNum, new Map());
+  }
+  const PAGE = 5000; // ponytail: pagination offset, suppose aucune écriture concurrente pendant le diff
+  for (let offset = 0; ; offset += PAGE) {
+    const r = await db.query({
+      cardTranslations: {
+        $: { fields: ["locale", "sourceContentVersion"], limit: PAGE, offset },
+        card: { $: { fields: ["id"] } },
+      },
+    });
+    const rows = (r.cardTranslations ?? []) as Array<{
+      locale?: string;
+      sourceContentVersion?: number | null;
+      card?: { id: string } | Array<{ id: string }> | null;
+    }>;
+    for (const t of rows) {
+      const card = Array.isArray(t.card) ? t.card[0] : t.card;
+      const dex = card ? dexById.get(card.id) : undefined;
+      if (dex && t.locale) dbTransByDex.get(dex)!.set(t.locale, t.sourceContentVersion ?? null);
     }
-    dbTransByDex.set(c.dexNum, tmap);
+    if (rows.length < PAGE) break;
   }
 
   // c) Diff.
