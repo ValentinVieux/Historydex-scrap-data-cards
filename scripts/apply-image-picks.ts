@@ -59,7 +59,9 @@ export function cropRect(W: number, H: number, b: Box) {
   const cx = bx + bw / 2, cy = by + bh / 2;
   const left = Math.max(0, Math.min(W - w, cx - w / 2));
   const top = Math.max(0, Math.min(H - h, cy - h / 2));
-  return { left: Math.round(left), top: Math.round(top), width: Math.round(w), height: Math.round(h) };
+  // Arrondis bornés à l'image : sans ça, top + height peut dépasser H d'1 px (« bad extract area », carte 2205).
+  const width = Math.min(W, Math.round(w)), height = Math.min(H, Math.round(h));
+  return { left: Math.min(Math.round(left), W - width), top: Math.min(Math.round(top), H - height), width, height };
 }
 
 const argv = process.argv.slice(2);
