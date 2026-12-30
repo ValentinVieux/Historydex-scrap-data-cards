@@ -16,6 +16,7 @@ const COUNTRY_FR: Record<string, string> = {
   NL: "Pays-Bas",
   BE: "Belgique",
   LU: "Luxembourg",
+  MC: "Monaco",
   DK: "Danemark",
   NO: "Norvège",
   SE: "Suède",

@@ -34,16 +34,28 @@ const dexSet = new Set((val("--dex") ?? "").split(",").filter(Boolean));
 const MAX = Number(val("--max") ?? 12);
 const FORCE = argv.includes("--force");
 const QUERY = val("--query"); // recherche Commons ciblée (ex. "Moby Dick Taber"), passée en tête
+const EN_TITLE = val("--en-title"); // titre de l'article Wikipédia EN, quand wikipediaTitle n'existe pas en FR (une seule carte)
+const NO_SEARCH = argv.includes("--no-search"); // sans recherche Commons (CirrusSearch bridé) : images des articles Wikipédia FR/EN seulement
 if (!dexSet.size) { console.error("usage: image-candidates.ts --dex a,b [--max 10] [--force]"); process.exit(1); }
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 async function api(host: string, params: Record<string, string>): Promise<any> {
   const u = new URL(`https://${host}/w/api.php`);
   for (const [k, v] of Object.entries({ format: "json", formatversion: "2", ...params })) u.searchParams.set(k, v);
-  await sleep(300); // ponytail: politesse fixe, file d'attente par hôte si on parallélise un jour
-  const res = await fetch(u, { headers: { "User-Agent": USER_AGENT } });
-  if (!res.ok) throw new Error(`${host} ${res.status}`);
-  return res.json();
+  // Commons répond parfois 200 + {error:"cirrussearch-too-busy-error"} (ou 429) : le traiter comme un vide
+  // faisait sortir des cartes « 0 fichiers Commons » (Trois Singes de Nikkō, 2026-12-27). On réessaie avec recul.
+  for (let attempt = 0; ; attempt++) {
+    await sleep(300 + attempt * 4000); // ponytail: politesse fixe, file d'attente par hôte si on parallélise un jour
+    let res: Response;
+    try { res = await fetch(u, { headers: { "User-Agent": USER_AGENT } }); }
+    catch (err) { if (attempt < 4) continue; throw err; }
+    if (res.status === 429 && attempt < 5) continue;
+    if (!res.ok) throw new Error(`${host} ${res.status}`);
+    const j: any = await res.json();
+    const code = String(j?.error?.code ?? "");
+    if (/too-busy|ratelimited|maxlag/.test(code)) { if (attempt < 5) continue; throw new Error(`${host} ${code}`); }
+    return j;
+  }
 }
 
 type Cand = { file: string; origin: string; width: number; height: number; url: string; thumb: string;
@@ -61,8 +73,8 @@ async function articleFiles(lang: "fr" | "en", title: string): Promise<{ files: 
 
 async function commonsInfo(files: string[]): Promise<Cand[]> {
   const out: Cand[] = [];
-  for (let i = 0; i < files.length; i += 40) {
-    const j = await api("commons.wikimedia.org", { action: "query", titles: files.slice(i, i + 40).join("|"),
+  for (let i = 0; i < files.length; i += 10) { // 10 et non 40 : avec extmetadata, la réponse est tronquée sur les gros articles (dodo : 3 fichiers sur 40+)
+    const j = await api("commons.wikimedia.org", { action: "query", titles: files.slice(i, i + 10).join("|"),
       prop: "imageinfo", iiprop: "url|size|mime|extmetadata", iiurlwidth: "1600" });
     for (const p of j.query?.pages ?? []) {
       const ii = p.imageinfo?.[0];
@@ -105,13 +117,13 @@ async function main() {
     const wt = card.canonical.wikipediaTitle ?? fr.title;
     try {
       const frA = await articleFiles("fr", wt);
-      const enTitle = frA.enTitle ?? wt;
+      const enTitle = EN_TITLE ?? frA.enTitle ?? wt;
       const enA = await articleFiles("en", enTitle);
       // ponytail: indice de recherche par type, à enrichir si un type ramène surtout du bruit
       const hint = ({ text: "illustration", person: "portrait", war: "painting", treaty: "painting", explor: "painting",
         paint: "painting", relig: "painting", cata: "painting" } as Record<string, string>)[card.canonical.type] ?? "";
       const searches = [];
-      for (const q of [...(QUERY ? [QUERY] : []), ...(hint ? [`"${enTitle}" ${hint}`, `"${enTitle}"`] : [`"${enTitle}"`])]) {
+      for (const q of NO_SEARCH ? [] : [...(QUERY ? [QUERY] : []), ...(hint ? [`"${enTitle}" ${hint}`, `"${enTitle}"`] : [`"${enTitle}"`])]) {
         const r = await api("commons.wikimedia.org", { action: "query", list: "search", srnamespace: "6",
           srsearch: `${q} filetype:bitmap`, srlimit: "12" });
         searches.push(...(r.query?.search ?? []).map((s: any) => s.title));
@@ -143,7 +155,7 @@ async function main() {
       if (entry.candidates.length) await sheet(entry.candidates, dir);
       console.log(`[${card.dexNum}] ${fr.title} — ${infos.length} fichiers Commons, ${entry.candidates.length} retenus`);
     } catch (err) {
-      console.warn(`[${card.dexNum}] erreur : ${(err as Error).message}`);
+      console.warn(`[${card.dexNum}] erreur : ${(err as Error).message}${(err as any).cause ? " — " + String((err as any).cause?.code ?? (err as any).cause) : ""}`);
     }
     brief.push(entry);
   }
