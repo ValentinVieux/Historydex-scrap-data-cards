@@ -15,6 +15,7 @@ export const AZURE_TO: Record<string, string> = {
   // Vague 2026-11 (codes Azure standard ; jusqu'ici traduites côté app, cf. CLAUDE.md).
   ru: "ru", "zh-Hans": "zh-Hans", cs: "cs", el: "el", ro: "ro", uk: "uk", vi: "vi", id: "id",
   hu: "hu", ar: "ar", he: "he", sv: "sv", da: "da", nb: "nb", fi: "fi",
+  "zh-Hant": "zh-Hant", th: "th", hi: "hi", ms: "ms", ca: "ca", sk: "sk", hr: "hr",
 };
 
 // Limites Azure : ≤ 1000 éléments ET ≤ 50 000 caractères/requête. On reste bien en dessous
